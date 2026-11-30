@@ -12,14 +12,14 @@
     "shares": 17.059,
     "avg_cost": 19.17,
     "cost": 327.02,
-    "price": 12.26,
-    "price_date": "2026-11-27",
+    "price": 12.51,
+    "price_date": "2026-11-30",
     "price_source": "close",
-    "value": 209.14,
-    "gain": -117.88,
-    "change_pct": -36.0,
+    "value": 213.41,
+    "gain": -113.61,
+    "change_pct": -34.7,
     "target": 20.0,
-    "target_to_go_pct": 63.1,
+    "target_to_go_pct": 59.9,
     "target_basis": "Override (decision 64): exit near break-even (cost $19.17), the investor's choice; below the rule's $23.40 (Street $26, 10 analysts, x 0.90). Nov 6: 76% above the price, 'distant' (decision 66).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -42,14 +42,14 @@
     "shares": 0.1769,
     "avg_cost": 1695.7868,
     "cost": 299.98,
-    "price": 1325.82,
-    "price_date": "2026-11-27",
+    "price": 1315.79,
+    "price_date": "2026-11-30",
     "price_source": "close",
-    "value": 234.54,
-    "gain": -65.45,
-    "change_pct": -21.8,
+    "value": 232.76,
+    "gain": -67.22,
+    "change_pct": -22.4,
     "target": 1950.0,
-    "target_to_go_pct": 47.1,
+    "target_to_go_pct": 48.2,
     "target_basis": "Own valuation (decision 64): ~32x FY27 EPS ~$61 (FY26 ~$49 +25%, capacity +30% in 2027); below Street avg ~$2,314 (TIKR, Oct 14). Above-the-high check: the $1,999.96 high (Jun 30) was set on lower earnings.",
     "target_date": "2026-10-31",
     "gtc": null,
@@ -69,14 +69,14 @@
     "shares": 8.0224,
     "avg_cost": 65.01,
     "cost": 521.54,
-    "price": 71.47,
-    "price_date": "2026-11-27",
+    "price": 71.65,
+    "price_date": "2026-11-30",
     "price_source": "close",
-    "value": 573.36,
-    "gain": 51.82,
-    "change_pct": 9.9,
+    "value": 574.8,
+    "gain": 53.27,
+    "change_pct": 10.2,
     "target": 73.8,
-    "target_to_go_pct": 3.3,
+    "target_to_go_pct": 3.0,
     "target_basis": "PROVISIONAL (Nov 5): median $82 of the 5 targets inside 90 days (Deutsche 75, Morgan Stanley 75, Guggenheim 82, New Street 82, UBS 82) x 0.90. None is post-report yet: reset when post-report notes appear (decision 63).",
     "target_date": "2026-11-05",
     "gtc": {
@@ -99,14 +99,14 @@
     "shares": 4.0131,
     "avg_cost": 130.92,
     "cost": 525.4,
-    "price": 82.93,
-    "price_date": "2026-11-27",
+    "price": 82.45,
+    "price_date": "2026-11-30",
     "price_source": "close",
-    "value": 332.81,
-    "gain": -192.59,
-    "change_pct": -36.7,
+    "value": 330.88,
+    "gain": -194.51,
+    "change_pct": -37.0,
     "target": 120.0,
-    "target_to_go_pct": 44.7,
+    "target_to_go_pct": 45.5,
     "target_basis": "PROVISIONAL (Nov 5): ~10 pre-report targets of unclear date (Barclays 109, Citi 125, RBC 129, Mizuho 130, BofA 131, Argus 135, JPM 140, UBS 150, BMO 175, Truist 185), median ~$133 x 0.90. Reset from post-call (Nov 5) notes.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -129,14 +129,14 @@
     "shares": 5.0342,
     "avg_cost": 99.92,
     "cost": 503.02,
-    "price": 87.4,
-    "price_date": "2026-11-27",
+    "price": 88.86,
+    "price_date": "2026-11-30",
     "price_source": "close",
-    "value": 439.99,
-    "gain": -63.03,
-    "change_pct": -12.5,
+    "value": 447.34,
+    "gain": -55.68,
+    "change_pct": -11.1,
     "target": 114.0,
-    "target_to_go_pct": 30.4,
+    "target_to_go_pct": 28.3,
     "target_basis": "PROVISIONAL: stale Street average $126.86 x 0.90 (getquin, undated). Post-report median not yet pulled: reset from screenshots (decision 63).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -159,14 +159,14 @@
     "shares": 7.0,
     "avg_cost": 78.5,
     "cost": 549.5,
-    "price": 66.63,
-    "price_date": "2026-11-27",
+    "price": 65.84,
+    "price_date": "2026-11-30",
     "price_source": "close",
-    "value": 466.41,
-    "gain": -83.09,
-    "change_pct": -15.1,
+    "value": 460.88,
+    "gain": -88.62,
+    "change_pct": -16.1,
     "target": 85.5,
-    "target_to_go_pct": 28.3,
+    "target_to_go_pct": 29.9,
     "target_basis": "Rule (decision 63): median $95 of 8 post-report targets, Nov 4-5 (Wells 87, BTIG 90, Bernstein 90, Rosenblatt 95, KeyBanc 95, BofA 98, Needham 100, Goldman 110) x 0.90. From news aggregators: confirm with a screenshot.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -189,14 +189,14 @@
     "shares": 1.0,
     "avg_cost": 1980.0,
     "cost": 1980.0,
-    "price": 1532.92,
-    "price_date": "2026-11-27",
+    "price": 1541.79,
+    "price_date": "2026-11-30",
     "price_source": "close",
-    "value": 1532.92,
-    "gain": -447.08,
-    "change_pct": -22.6,
+    "value": 1541.79,
+    "gain": -438.21,
+    "change_pct": -22.1,
     "target": 1800.0,
-    "target_to_go_pct": 17.4,
+    "target_to_go_pct": 16.7,
     "target_basis": "PROVISIONAL (Nov 5): 3 post-report targets, below the rule's 5 (Cantor 2,000, BTIG 2,050, Raymond James 2,000), median $2,000 x 0.90. Reset when 5+ are listed.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -215,9 +215,9 @@
   "totals": {
    "USD": {
     "cost": 4706.45,
-    "value": 3789.17,
-    "gain": -917.29,
-    "change_pct": -19.5
+    "value": 3801.87,
+    "gain": -904.59,
+    "change_pct": -19.2
    }
   },
   "closed": [
@@ -392,6 +392,37 @@
    "gate": "Exit at market, whatever the price, if the first 500 MW energy services agreement is not signed by Dec 31, 2026, or if new shares are issued.",
    "finviz": "https://finviz.com/quote.ashx?t=LBRT",
    "days": [
+    {
+     "date": "2026-11-30",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Headlines are routine market/dividend commentary; no update on 500MW ESA signing or share issuance.",
+     "summary": "Recent coverage includes a general 'what investors missed' piece on Liberty Energy's stock moves and an unrelated dividend-stock roundup that mentions the company. Neither item addresses progress toward the first 500 MW energy services agreement or any new share issuance.",
+     "headlines": [
+      {
+       "date_iso": "2026-11-28",
+       "time": null,
+       "headline": "Did Liberty Energy's Fall Catch You Out? What Investors Missed",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b180c8ce714c5425b334008d7c4a870d269d1a1c16b40af34af3b35b301164b9",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-27",
+       "time": null,
+       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
     {
      "date": "2026-11-27",
      "sentiment": "none",
@@ -1114,6 +1145,180 @@
    "gate": "Q4 report (~late Jan 2027): 2027 guidance implies >= 20% sales growth and gross margin >= 56%; re-score if not, or if the US DUV export bill passes.",
    "finviz": "https://finviz.com/quote.ashx?t=ASML",
    "days": [
+    {
+     "date": "2026-11-30",
+     "sentiment": "neutral",
+     "gate_relevant": true,
+     "reason": "Analysts stay bullish on ASML, but a proposed MATCH Act could cut 2028 sales ~10%, bearing on the export-bill gate.",
+     "summary": "JPMorgan named ASML its top European chip stock, reiterating a buy at current valuation levels. Separately, JPMorgan estimated that the proposed MATCH Act, which would tighten US-driven export/service restrictions on ASML's DUV tools to China, could cut 2028 sales by about 10%. The bill has not passed; its final scope remains unsettled.",
+     "headlines": [
+      {
+       "date_iso": "2026-11-30",
+       "time": null,
+       "headline": "JPMorgan Names ASML Its Top European Chip Stock",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=bde98cfcefc2138a59677eee393d8aec04a0c5449bd9db4a01a1ab5dc3e54a34",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": null,
+       "headline": "ASML's 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b79a9c6a595cd328714f3c5d83021a0d241169092bf2adc8671141a44bc2a877",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": null,
+       "headline": "ASML Into 2027: A 20x P/E With Customers Lined Up For 2030",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=8918aa8579d651884d7c678df579ac660d039b84d55dad8eb87362097d5136ae",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "13:34",
+       "headline": "Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=5951d3ce6c951a80836f77f70b6cc877fc8f9e1ffed7c1fd37ef3543decbb868",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "12:41PM",
+       "headline": "European shares log modest November loss on AI concerns; Spanish elections in focus",
+       "source": "Reuters",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "12:37",
+       "headline": "JPMorgan reiterated this semi equipment stock as a top pick at 1997 lows",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=f1533f1dbef77f8465c2032cafc9ceb5cc9929059591513ef6cf163cf9e845ec",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "10:57",
+       "headline": "Tesla, SpaceX Merger Talks; Novartis Down on Skin Treatment Results | Stock Movers",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b021a9467f894c4ecc90b70bb6636bca46a397a22d9fd1635a906ea251f28a47",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "10:22",
+       "headline": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is “Still Being Underestimated”",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=ff62807528bb294c9753ff2e6cacb0976139df196b9508f14f8153b40aa75cd6",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "08:00",
+       "headline": "ASML reports transactions under its current share buyback program",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=a232126cca1eb3b2a1c23c804f83a0a8c8ee147b8cecf736dff9397deb39e774",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "07:25",
+       "headline": "ASML's Cash Generation Strengthens, But is the Growth Sustainable?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=620553d4d27f4c1d991e0e12e4d1fac407c6dbcac6f6df983f8f734667009173",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "07:23AM",
+       "headline": "Morgan Stanley sees go time for U.S. stocks, adds these stocks to buy list",
+       "source": "Investing.com",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "03:55",
+       "headline": "ASML: The Company's Monopoly Is Under Threat",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=b0629da58ae68d602e82b9a6c9058e5f6a2d7f44c1a4d76f00e7d3dc2fcc1151",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-29",
+       "time": "11:50",
+       "headline": "2 AI Infrastructure Stocks Worth a Second Look—and 1 Tech Stock to Approach With Caution",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b5c1fae1ef53207f581234f78ce918f8620cd4cae980114eaaa1c597ebe883e7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-28",
+       "time": "10:53",
+       "headline": "Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=d9b5b0d6785e07ee76583c3c3413e65a596f58ce11b3cf7b29d3ac3672da2424",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-28",
+       "time": "08:05",
+       "headline": "Semiconductor Equipment Stocks Face a Valuation Reset Despite Still-Strong Growth and Returns",
+       "source": "ChartMill",
+       "url": "https://finnhub.io/api/news?id=b1500f939bfe2b59d5f76c8c49b7e27838c344659b77437ccde169c7aeea015b",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-11-27",
      "sentiment": "positive",
@@ -4230,6 +4435,37 @@
    "finviz": "https://finviz.com/quote.ashx?t=NYT",
    "days": [
     {
+     "date": "2026-11-30",
+     "sentiment": "positive",
+     "gate_relevant": true,
+     "reason": "Coverage frames a 2027 outlook built on digital bundling driving sustainable subscriber growth, matching the gate's focus.",
+     "summary": "Reports describe The New York Times' 2027 outlook as centered on a digital bundling strategy intended to sustain subscriber growth. A separate piece on key investor takeaways reinforces the same bundling/subscriber growth narrative. Specific Q4 digital-add and subscription revenue-growth figures were not detailed in these items.",
+     "headlines": [
+      {
+       "date_iso": "2026-11-29",
+       "time": null,
+       "headline": "The New York Times' 2027 Outlook: Digital Bundling Strategy Drives Sustainable Subscriber Growth",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=27f88951633ef73fa50ecff979a6e014a0177ebbdb589834b36f8c3ceb08dc7b",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-29",
+       "time": null,
+       "headline": "The New York Times: 3 Key Takeaways for Long-Term Investors",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0a5e9fb31cea084ebb152a20d2e4a94a724707733210ec90f5d04a26a866524a",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
+    {
      "date": "2026-11-27",
      "sentiment": "none",
      "gate_relevant": false,
@@ -5158,6 +5394,59 @@
    "gate": "Q4 report (~Feb 2027): Q4 Energy Storage realized price >= $18/kg (Q4 guided lower) and 2027 volume still 240-260 kt LCE.",
    "finviz": "https://finviz.com/quote.ashx?t=ALB",
    "days": [
+    {
+     "date": "2026-11-30",
+     "sentiment": "neutral",
+     "gate_relevant": true,
+     "reason": "Coverage describes a divided/volatile lithium price market, the key swing factor for the Energy Storage price gate.",
+     "summary": "Commentary describes lithium battery stocks as facing a divided market even as EV demand (e.g., Tesla) stays strong, with price volatility clouding the near-term picture for lithium producers. One piece questions whether Albemarle's cash generation can lift the stock meaningfully, and another surveys lithium stocks with long-term potential amid ongoing price swings. None of the items give a specific Q4 realized price figure.",
+     "headlines": [
+      {
+       "date_iso": "2026-11-30",
+       "time": null,
+       "headline": "Battery Stocks Look Better Than They Are: Tesla Strength Masks a Divided Lithium Market",
+       "source": "ChartMill",
+       "url": "https://finnhub.io/api/news?id=ba16070b0e216184118ec9552cd6b662b27c0926b1500927eb8d27262ce1b378",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": null,
+       "headline": "Lithium Price Volatility: 4 Stocks With Long-Term Potential",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=3cd02443db3fe5a4877b9fd06b8ae45a8cf099b209da40e2460b4d4dab47077d",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": null,
+       "headline": "Can Albemarle's Cash Pull Its Stock Up 50%?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=8d1d261f5f780aed0fcad997ebbe91a240b41b185adae7d4c63a64092bbb6237",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-28",
+       "time": "13:09",
+       "headline": "Albemarle Stock And Rare Earth Shares Tied To Supply Chain Shifts",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=4206daf4dbbe31d7a484841cd9a583405c5a4a997ec411cb3742a6c52e38a55e",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-11-27",
      "sentiment": "none",
@@ -6412,6 +6701,14 @@
    "finviz": "https://finviz.com/quote.ashx?t=HLNE",
    "days": [
     {
+     "date": "2026-11-30",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "No new headlines in the review window and no fresh news found bearing on evergreen flows or fee-related earnings.",
+     "summary": "No relevant news.",
+     "headlines": []
+    },
+    {
      "date": "2026-11-27",
      "sentiment": "none",
      "gate_relevant": false,
@@ -7333,6 +7630,191 @@
    "gate": "Q4 report (~Feb 3, 2027): Q4 bookings inside $63.25-65.25B, Mobility constant-currency bookings growth >= 15% (Q3 ~17%), and the Q1 EPS guide not below consensus.",
    "finviz": "https://finviz.com/quote.ashx?t=UBER",
    "days": [
+    {
+     "date": "2026-11-30",
+     "sentiment": "positive",
+     "gate_relevant": false,
+     "reason": "News covers the Delivery Hero stake and robotaxi fleet growth, not the specific Q4 bookings/Mobility growth/EPS-guide gate items.",
+     "summary": "Uber secured 87% of Delivery Hero shares following its takeover offer, advancing its international delivery push. Separately, Uber said it expects more than 2,000 driverless vehicles on its platform in 2027, continuing its autonomous-ride expansion. Neither item updates the specific Q4 Gross Bookings range, Mobility growth rate, or Q1 EPS guidance referenced in the gate.",
+     "headlines": [
+      {
+       "date_iso": "2026-11-30",
+       "time": null,
+       "headline": "Uber secures 87% of Delivery Hero shares following takeover offer",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=9dfc6bb8f509de315fa844d876c2126b68166fa1852e9371b06c9ada08dee490",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": null,
+       "headline": "Uber Expects More Than 2,000 Driverless Vehicles in 2027. Who Keeps the Economics?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=2a46ed81eea83e61e106465a5cbfc3e1b8fe7c973aec1d998dbec3918314f313",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-29",
+       "time": null,
+       "headline": "California Waymos Drove Empty 47.9% of the Time in Q3. That's Good News for Uber",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b8fa7162ebf14bf24f4b8a5a9125d640825232b3f90f216b5c10f178938d7bd9",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "11:03",
+       "headline": "Bill Ackman Sees “Bull Run” To End 2026, As Stocks Look “Pretty Cheap.” His Fund Had Over $6 Billion In These 3 Tech Stocks",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=cd0371ce3866b4a86e243acea81cb77bacfba3c5a00bda591a1e4a6ec1db3d42",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "10:15",
+       "headline": "Jason Calacanis Pencils “$500k in Total Revenue” per Robotaxi. That’s the Math Behind Uber’s 35,000 Lucids",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=14752a04ad13633f02f112c74dd6162ffc429573ced432ae193098c82cc3b46b",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "09:33",
+       "headline": "Cathie Wood, Brad Gerstner and 2 Other Famous Investors Own Tesla. Here’s Who Bought Recently",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0cafef01d5b8916ca7df1e3628f588e5b416fb10cc49a03e375eebbabfe931d7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "07:42",
+       "headline": "The Zacks Analyst Blog Highlights Uber, Lyft and Grab",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=8de2ab8c50be04eeb0956b932a2c560b087b2e46096de7224708cb3b3f46a062",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "07:17",
+       "headline": "Prediction: Uber Stock Could Have Another 30% Rally Ahead",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=644b6ffdbce7f8b2e8b0eedc62d95dbcf316ee345043c11c2d55811ca3de161d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "06:00",
+       "headline": "McDonald’s Just Gained 13% in a Month on Its “Intervention on Value”: Take Profits, or Buy More?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=8afe3ed9d76c40d58a595eb6437aa97f9f84b1837388190735715203c4f95f65",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "00:16",
+       "headline": "Trump Warns Europe Off a 3% Digital Tax on Google, Meta and Amazon. Here’s Who Has the Most to Lose",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=cfa56d9c1944c99feb658f9c73bffbba9a16729d9d329908dfead8454e62683c",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-29",
+       "time": "07:35",
+       "headline": "California Waymos Drove Empty 47.9% of the Time in Q3. That’s Good News for Uber",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b8fa7162ebf14bf24f4b8a5a9125d640825232b3f90f216b5c10f178938d7bd9",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-28",
+       "time": "15:46",
+       "headline": "Rivian Soars 18% in a Week, Tesla Up 16%, as Tech Rebounds. Autonomy & AI Day Is Next",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=f132f1ce7c0511ab16e8085500b2a3888ca1d9cbb3fe5c32c928fec486fe8228",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-28",
+       "time": "09:02",
+       "headline": "Booking vs. Uber: Which Consumer Stock Is a Better Buy for 2027?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=70731f9fa6861bf17f4d7eaf21185564be13eab486e691096b891b39966c5234",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-27",
+       "time": "20:40",
+       "headline": "WeRide: Q3 Proves The International Robotaxi Inflection While The Market Prices It For Distress (Strong Buy)",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=18d3030ea9e897d42af72a16f3ba3f4e6c07217f11dd23f36c93c05ba7d4acc4",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-27",
+       "time": "19:12",
+       "headline": "Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=36329ce322fbf824276b93fb1d9e4c5a3683727ae39880d6f064e01dd35a8e71",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-27",
+       "time": "18:25",
+       "headline": "BCV: Good For Diversification, But Still Impacted By Tech Worries",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=3bef52650256eb7c435927d4ca10162b37462ebc15b3c058acc289d269286803",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-11-27",
      "sentiment": "positive",
@@ -11713,6 +12195,114 @@
    "gate": "Q4 report (~Feb 2027): FX-neutral revenue growth >= 35% (Q3 41%, down ~2 points a quarter), 15-90 day NPL <= 7.5% (Q3 7.0%), and operating margin >= 6% (Q3 6.3%).",
    "finviz": "https://finviz.com/quote.ashx?t=MELI",
    "days": [
+    {
+     "date": "2026-11-30",
+     "sentiment": "positive",
+     "gate_relevant": false,
+     "reason": "Rally is driven by Brazil political/macro sentiment (finance minister pick), not by updated revenue growth, NPL, or margin data.",
+     "summary": "MercadoLibre shares rose roughly 13% over the week after Brazil's Lula administration named a new finance minister, which markets read as pro-business. Coverage frames the stock as potentially undervalued on this improved macro sentiment, with the 'rebound' narrative gaining traction. These items are about market sentiment and valuation, not new operating metrics like FX-neutral revenue growth, NPL ratios, or margins.",
+     "headlines": [
+      {
+       "date_iso": "2026-11-28",
+       "time": null,
+       "headline": "MercadoLibre Soars 13% in a Week as Brazil Cheers Lula's Finance Minister Pick. Is the Bottom In?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=fafeaff38a01b4054f0fcee7447078ac825424397df03fa3af1c6cd00c67b099",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-29",
+       "time": null,
+       "headline": "MercadoLibre (MELI) Stock Could Be 49% Undervalued As Brazil Policy News Lifts Sentiment",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=cfde20d4f12a0230c8041195d32b315d6af696d2e11563f716148bf49e99e12d",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-29",
+       "time": null,
+       "headline": "MercadoLibre (MELI) Rebound Puts Undervalued Narrative Back In Focus",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=93f2df24340551056b8f2718fda87f5b2d8ae528a51fa94b0c3767e9f151cec1",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "07:05",
+       "headline": "2 Beaten-Down Stocks With Massive Upside Potential to Buy and Hold",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=f1ea5bcc5f10f5d03ded09f9f7d4853b8641c214640981f0036fec7d75224376",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-30",
+       "time": "03:29",
+       "headline": "10 Big Funds Bought MercadoLibre Last Quarter, While 7 Sold. Who’s Right?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=e45ee80f76c4cc9f3efce770b8a7275eccbd84713fd5888b2746b49c45388878",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-29",
+       "time": "05:01",
+       "headline": "MercadoLibre: A Growth Stock With A Repricing Catalyst",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=2dd51b26af4c4d3cc44f8f386d8511ddbdea929911f406f3efaaccd58375d901",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-28",
+       "time": "16:01",
+       "headline": "MercadoLibre Soars 13% in a Week as Brazil Cheers Lula’s Finance Minister Pick. Is the Bottom In?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=fafeaff38a01b4054f0fcee7447078ac825424397df03fa3af1c6cd00c67b099",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-28",
+       "time": "10:55",
+       "headline": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=6f2c111af251459b472d174eeca63c017a35acd9add0c4abd4a5104e5b82ce02",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-11-27",
+       "time": "08:26",
+       "headline": "What's Going on with MercadoLibre Shares on Friday?",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=ffd3bc48ec32418e33475410b3f1aafb5a2555c40bef3ee1bdb2e4da18d26d3f",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-11-27",
      "sentiment": "neutral",
