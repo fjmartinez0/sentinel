@@ -42,11 +42,11 @@
     "shares": 0.1769,
     "avg_cost": 1695.7868,
     "cost": 299.98,
-    "price": 1322.96,
+    "price": 1323.35,
     "price_date": "2026-12-04",
     "price_source": "close",
-    "value": 234.03,
-    "gain": -65.95,
+    "value": 234.1,
+    "gain": -65.88,
     "change_pct": -22.0,
     "target": 1950.0,
     "target_to_go_pct": 47.4,
@@ -215,8 +215,8 @@
   "totals": {
    "USD": {
     "cost": 4706.45,
-    "value": 3771.49,
-    "gain": -934.96,
+    "value": 3771.56,
+    "gain": -934.9,
     "change_pct": -19.9
    }
   },
