@@ -12,14 +12,14 @@
     "shares": 17.059,
     "avg_cost": 19.17,
     "cost": 327.02,
-    "price": 14.07,
-    "price_date": "2026-12-04",
+    "price": 13.19,
+    "price_date": "2026-12-07",
     "price_source": "close",
-    "value": 240.02,
-    "gain": -87.0,
-    "change_pct": -26.6,
+    "value": 225.01,
+    "gain": -102.01,
+    "change_pct": -31.2,
     "target": 20.0,
-    "target_to_go_pct": 42.1,
+    "target_to_go_pct": 51.6,
     "target_basis": "Override (decision 64): exit near break-even (cost $19.17), the investor's choice; below the rule's $23.40 (Street $26, 10 analysts, x 0.90). Nov 6: 76% above the price, 'distant' (decision 66).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -42,14 +42,14 @@
     "shares": 0.1769,
     "avg_cost": 1695.7868,
     "cost": 299.98,
-    "price": 1323.35,
-    "price_date": "2026-12-04",
+    "price": 1333.6,
+    "price_date": "2026-12-07",
     "price_source": "close",
-    "value": 234.1,
-    "gain": -65.88,
-    "change_pct": -22.0,
+    "value": 235.91,
+    "gain": -64.07,
+    "change_pct": -21.4,
     "target": 1950.0,
-    "target_to_go_pct": 47.4,
+    "target_to_go_pct": 46.2,
     "target_basis": "Own valuation (decision 64): ~32x FY27 EPS ~$61 (FY26 ~$49 +25%, capacity +30% in 2027); below Street avg ~$2,314 (TIKR, Oct 14). Above-the-high check: the $1,999.96 high (Jun 30) was set on lower earnings.",
     "target_date": "2026-10-31",
     "gtc": null,
@@ -69,14 +69,14 @@
     "shares": 8.0224,
     "avg_cost": 65.01,
     "cost": 521.54,
-    "price": 72.95,
-    "price_date": "2026-12-04",
+    "price": 72.74,
+    "price_date": "2026-12-07",
     "price_source": "close",
-    "value": 585.23,
-    "gain": 63.7,
-    "change_pct": 12.2,
+    "value": 583.55,
+    "gain": 62.01,
+    "change_pct": 11.9,
     "target": 73.8,
-    "target_to_go_pct": 1.2,
+    "target_to_go_pct": 1.5,
     "target_basis": "PROVISIONAL (Nov 5): median $82 of the 5 targets inside 90 days (Deutsche 75, Morgan Stanley 75, Guggenheim 82, New Street 82, UBS 82) x 0.90. None is post-report yet: reset when post-report notes appear (decision 63).",
     "target_date": "2026-11-05",
     "gtc": {
@@ -99,14 +99,14 @@
     "shares": 4.0131,
     "avg_cost": 130.92,
     "cost": 525.4,
-    "price": 84.76,
-    "price_date": "2026-12-04",
+    "price": 84.42,
+    "price_date": "2026-12-07",
     "price_source": "close",
-    "value": 340.15,
-    "gain": -185.24,
-    "change_pct": -35.3,
+    "value": 338.79,
+    "gain": -186.61,
+    "change_pct": -35.5,
     "target": 120.0,
-    "target_to_go_pct": 41.6,
+    "target_to_go_pct": 42.1,
     "target_basis": "PROVISIONAL (Nov 5): ~10 pre-report targets of unclear date (Barclays 109, Citi 125, RBC 129, Mizuho 130, BofA 131, Argus 135, JPM 140, UBS 150, BMO 175, Truist 185), median ~$133 x 0.90. Reset from post-call (Nov 5) notes.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -129,14 +129,14 @@
     "shares": 5.0342,
     "avg_cost": 99.92,
     "cost": 503.02,
-    "price": 87.52,
-    "price_date": "2026-12-04",
+    "price": 83.05,
+    "price_date": "2026-12-07",
     "price_source": "close",
-    "value": 440.59,
-    "gain": -62.42,
-    "change_pct": -12.4,
+    "value": 418.09,
+    "gain": -84.93,
+    "change_pct": -16.9,
     "target": 114.0,
-    "target_to_go_pct": 30.3,
+    "target_to_go_pct": 37.3,
     "target_basis": "PROVISIONAL: stale Street average $126.86 x 0.90 (getquin, undated). Post-report median not yet pulled: reset from screenshots (decision 63).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -159,14 +159,14 @@
     "shares": 7.0,
     "avg_cost": 78.5,
     "cost": 549.5,
-    "price": 64.56,
-    "price_date": "2026-12-04",
+    "price": 63.86,
+    "price_date": "2026-12-07",
     "price_source": "close",
-    "value": 451.92,
-    "gain": -97.58,
-    "change_pct": -17.8,
+    "value": 447.02,
+    "gain": -102.48,
+    "change_pct": -18.6,
     "target": 85.5,
-    "target_to_go_pct": 32.4,
+    "target_to_go_pct": 33.9,
     "target_basis": "Rule (decision 63): median $95 of 8 post-report targets, Nov 4-5 (Wells 87, BTIG 90, Bernstein 90, Rosenblatt 95, KeyBanc 95, BofA 98, Needham 100, Goldman 110) x 0.90. From news aggregators: confirm with a screenshot.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -189,14 +189,14 @@
     "shares": 1.0,
     "avg_cost": 1980.0,
     "cost": 1980.0,
-    "price": 1479.54,
-    "price_date": "2026-12-04",
+    "price": 1467.1,
+    "price_date": "2026-12-07",
     "price_source": "close",
-    "value": 1479.54,
-    "gain": -500.46,
-    "change_pct": -25.3,
+    "value": 1467.1,
+    "gain": -512.9,
+    "change_pct": -25.9,
     "target": 1800.0,
-    "target_to_go_pct": 21.7,
+    "target_to_go_pct": 22.7,
     "target_basis": "PROVISIONAL (Nov 5): 3 post-report targets, below the rule's 5 (Cantor 2,000, BTIG 2,050, Raymond James 2,000), median $2,000 x 0.90. Reset when 5+ are listed.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -215,9 +215,9 @@
   "totals": {
    "USD": {
     "cost": 4706.45,
-    "value": 3771.56,
-    "gain": -934.9,
-    "change_pct": -19.9
+    "value": 3715.47,
+    "gain": -990.99,
+    "change_pct": -21.1
    }
   },
   "closed": [
@@ -392,6 +392,26 @@
    "gate": "Exit at market, whatever the price, if the first 500 MW energy services agreement is not signed by Dec 31, 2026, or if new shares are issued.",
    "finviz": "https://finviz.com/quote.ashx?t=LBRT",
    "days": [
+    {
+     "date": "2026-12-07",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Only a valuation/opinion piece; no news confirming or denying the 500MW ESA signing or new share issuance.",
+     "summary": "The sole new item is a Yahoo valuation commentary arguing Liberty Energy looks overvalued after a 45% five-year gain. It contains no information on the pending first 500 MW energy services agreement or any share issuance.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-05",
+       "time": null,
+       "headline": "Liberty Energy (LBRT) Stock Looks Overvalued As 45% Five Year Gain Holds",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=f22017f27c43a44f979d1306172dca62aede4decf720c94189a53c1c7e216b00",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "sentiment": "neutral",
@@ -1235,6 +1255,191 @@
    "gate": "Q4 report (~late Jan 2027): 2027 guidance implies >= 20% sales growth and gross margin >= 56%; re-score if not, or if the US DUV export bill passes.",
    "finviz": "https://finviz.com/quote.ashx?t=ASML",
    "days": [
+    {
+     "date": "2026-12-07",
+     "sentiment": "neutral",
+     "gate_relevant": true,
+     "reason": "Dutch minister lobbying against the US DUV export bill keeps the gate's regulatory risk live; buyback is routine.",
+     "summary": "The Dutch trade minister traveled to Washington to lobby against a US bill that would tighten export curbs on ASML's DUV tools, with the bill's fate still undecided. Separately, ASML disclosed routine transactions under its existing share buyback program, and a SemiAnalysis note said over half of low-NA EUV orders now come from DRAM customers, tying ASML more to memory demand.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-07",
+       "time": null,
+       "headline": "Dutch trade minister heads to Washington to lobby against U.S. bill targeting ASML",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=38c9515c4acbb744cdf50b91a83b447bbc184a4e49710ed3d669a9cd1ae46177",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": null,
+       "headline": "ASML reports transactions under its current share buyback program",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=d64b70cd8d5667e36c897088124c9e8dd23d02d3305258f32fb479cfec510e71",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": null,
+       "headline": "Over Half of ASML's Low-NA EUV Orders \"Now Come From DRAM,\" per SemiAnalysis. That Ties ASML to Memory",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=15061f009a8762e612b1dc589ccff7082a5aeaf26edf30ef73ddb81fc93ae2ec",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "12:33",
+       "headline": "This International ETF Charges 0.04%, or $4 a Year on $10,000. It Owns About 1,000 Developed-Market Stocks",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=201c77b5b18e6de24b5e36ef7f7b730cc3002415ef31a85fd41be995e7125e20",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "12:06",
+       "headline": "European Stocks Fall Monday as EU, Euro Area GDP Growth Slows",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=6e8cae64fe6ecb0a1a182b790298ff829790477052955ea57580b8e0040acb55",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "04:54AM",
+       "headline": "European shares hold ground as banks counter industrials weakness; GDP data, Fed in focus",
+       "source": "Reuters",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "04:27PM",
+       "headline": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
+       "source": "Barrons.com",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "03:17",
+       "headline": "'Dutch Trade Minister to Visit US to Stop ASML Export Curbs' - Bloomberg",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=0e4cce99eedabdd768fb97ef01a4ad8d59b6c3309dbace98a1790d9a9bc90252",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "23:06",
+       "headline": "SCHD-Inspired 4-Factor Dividend Growth Strategy Selections For December 2026",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=73c450709ead724a6ba6a994efc3b84e6c0e33bb02207b833b96037640135682",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "22:57",
+       "headline": "TSMC’s CEO Says Toolmakers “Did Not Give Us Enough Tools.” That’s Good News for ASML",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=1b2aa08d5bd41efdcf6719030feaadc68bf2bf38b34e982d983217bc0b5cdcbe",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "14:18",
+       "headline": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=c2f7c18f4f94611b72ae048985812113450ccd4d33aebb3aa6c127bcbb217871",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "13:59",
+       "headline": "Top 15 High Growth Dividend Stocks For December 2026",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=c60546d17ef87a4eea81514114265325445d184bdaf1d4b3c2257bed27c3f70c",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "11:36",
+       "headline": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=15061f009a8762e612b1dc589ccff7082a5aeaf26edf30ef73ddb81fc93ae2ec",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "04:33",
+       "headline": "This International ETF Has Been Around Since 2007, and It Has Beaten EFA Over 10 Years",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=1fafd821d60de8cf466958a19b9e539a9bdc6104714096cfc2f571c0eb47df4d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-05",
+       "time": "14:06",
+       "headline": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=182b4f74b370ad07add46399b406fb6e3fceb27287a27d3c6bda45964e817430",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-05",
+       "time": "08:31AM",
+       "headline": "Tired of AI whiplash? Buy these 4 'chokepoint' stocks instead, according to one fund manager.",
+       "source": "MarketWatch",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "sentiment": "negative",
@@ -5155,6 +5360,103 @@
    "finviz": "https://finviz.com/quote.ashx?t=NYT",
    "days": [
     {
+     "date": "2026-12-07",
+     "sentiment": "positive",
+     "gate_relevant": false,
+     "reason": "Letterboxd deal and $500M buyback are capital-allocation positives but don't speak to the digital-subscriber gate.",
+     "summary": "The New York Times agreed to acquire film-fan platform Letterboxd for $330 million in cash, expanding beyond core journalism. The company also authorized a new $500 million share repurchase program, bringing total buyback capacity to $640 million. Neither item addresses digital-only subscriber adds or subscription revenue growth, which won't be reported until the Q4/Q1 outlook in February.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-07",
+       "time": null,
+       "headline": "New York Times to buy film-fan platform Letterboxd for $330 million",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=80bdca369ef5a20b1b15ab0558c4ae68a9873250180925e91ce7ce459e2e5d2d",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": null,
+       "headline": "The New York Times Company Announces $500 Million Share Repurchase Authorization",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=93d80063b6f199aa744254a5d0afbb6c2b4f53c66b867419c24589ab1bf3e3db",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "12:36",
+       "headline": "New York Times Makes Major Move Beyond Journalism",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=dd869fe647be2fd583b873cd6e0bf5376c1ff545f2e86c1a1ac2ba136a972184",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "09:42AM",
+       "headline": "New York Times Signs $330 Million Deal to Buy Letterboxd",
+       "source": "The Wall Street Journal",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "08:00",
+       "headline": "The New York Times Company to Acquire Letterboxd",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=2a29856e3c193ab4a76220c258a1cccc4ce5174e7f122bc5a1d8717b0243aa0e",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "04:05",
+       "headline": "The New York Times Company To Acquire Film Analysis And Discussion Platform Letterboxd For $330M In Cash",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=62a350c3323ad380c74dba104ceb9102702046e7793ccd6cb97d629c1c879463",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "04:03",
+       "headline": "The New York Times Authorizes New $500M Share Repurchase Program, Bringing Total Available Buyback Capacity To $640M",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=646e4e145f51475c4340e0da617dbdca02897b482d43fc7084a2c0a5a652c01f",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "08:20",
+       "headline": "Apple’s First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT’s Kevin Roose. That’s Upside for Apple’s 4% Growth Forecast",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0b3dfb0653cc77719676663fedf755b268595f2297f0f388ce8c59e2d9ff8660",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
+    {
      "date": "2026-12-04",
      "sentiment": "positive",
      "gate_relevant": false,
@@ -6204,6 +6506,48 @@
    "gate": "Q4 report (~Feb 2027): Q4 Energy Storage realized price >= $18/kg (Q4 guided lower) and 2027 volume still 240-260 kt LCE.",
    "finviz": "https://finviz.com/quote.ashx?t=ALB",
    "days": [
+    {
+     "date": "2026-12-07",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "No company-specific news; only tangential mining-sector listicles unrelated to pricing or volume guidance.",
+     "summary": "No relevant news.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-07",
+       "time": "13:11",
+       "headline": "Golds Jobs Report Rally Looks Different Inside These Mining Funds",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=4fa0090a9b2d8ada73bda12df77c80d344410d3a5a553fcdb8979825a2f8a13e",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "06:06",
+       "headline": "LAC's Thacker Pass Costs Surge 31%: Can Funding Ease Concerns?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=1f3e7328c4cfdff3587dab11e056e47888d7d4b9ff23c0ef1fc12b9077b92d46",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-05",
+       "time": "08:27",
+       "headline": "5 Oversold Dividend Stocks To Buy for 2027",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=1e9cf5cfa6039a3e4b9305c180d521ac98aeaaef4adcb10b39f8225a22c86eea",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "sentiment": "negative",
@@ -7657,6 +8001,37 @@
    "finviz": "https://finviz.com/quote.ashx?t=HLNE",
    "days": [
     {
+     "date": "2026-12-07",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "Only a workplace-award mention and a generic value-stock listicle; nothing on inflows or fee earnings.",
+     "summary": "No relevant news.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-07",
+       "time": "07:00",
+       "headline": "Hamilton Lane Named a Best Place to Work in Money Management for the 15th Consecutive Year",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b0612c649dbd7ce0b1047cfe78851bc452573693454338ef3e6ff2c61d9f1192",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "02:07",
+       "headline": "3 US Value Stocks Built for Higher Rates",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=809da78e15094aadee995bec036e58f448dc8bec02d17f11b786849a303bdd64",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
+    {
      "date": "2026-12-04",
      "sentiment": "none",
      "gate_relevant": false,
@@ -8652,6 +9027,191 @@
    "gate": "Q4 report (~Feb 3, 2027): Q4 bookings inside $63.25-65.25B, Mobility constant-currency bookings growth >= 15% (Q3 ~17%), and the Q1 EPS guide not below consensus.",
    "finviz": "https://finviz.com/quote.ashx?t=UBER",
    "days": [
+    {
+     "date": "2026-12-07",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Competitive delivery/robotaxi news is thesis-adjacent but doesn't bear on bookings or EPS guidance specifics.",
+     "summary": "DoorDash expanded its drone-delivery partnership with Alphabet's Wing, positioned as a challenge to Uber Eats. Separately, a WSJ report said Waymo's robotaxi rollout is losing momentum amid a service suspension, a federal investigation, and a D.C. setback, while Uber also announced a new Uber Eats partnership with Leap to add premium fashion and lifestyle brands in 11 US markets. None of these address Q4 bookings range, Mobility growth, or EPS guidance directly.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-07",
+       "time": null,
+       "headline": "DoorDash's Expanded Pact With Alphabet's Wing Challenges Uber Eats in the Skies",
+       "source": "Barrons.com",
+       "url": "https://finnhub.io/api/news?id=0cd065727011c39cae357bcd5f27bc20b3d0d390faf20c3630fe516a82256449",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": null,
+       "headline": "Waymo's Robotaxi Rollout Is Losing Momentum",
+       "source": "WSJ via Benzinga",
+       "url": "https://finnhub.io/api/news?id=503c0d7de4842d5e0e9b2480b895e1953eb85431b97d99af2a67e51b0a323e1a",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": null,
+       "headline": "Uber, Leap Partner To Bring Premium Fashion And Lifestyle Brands To Uber Eats Across 11 U.S. Markets",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=90a914e95a08c9468d8dfd3e129b9ce67ffa050ba6a6de7fd917d31bbeb40894",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "13:39",
+       "headline": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=bf30fe57ce4615b4136df1a763dff4b1e26d9592437f85957111ac5a9bb34746",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "12:52",
+       "headline": "DoorDash’s Expanded Pact With Alphabet’s Wing Challenges Uber Eats in the Skies",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0cd065727011c39cae357bcd5f27bc20b3d0d390faf20c3630fe516a82256449",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "12:00",
+       "headline": "Linux Foundation Announces Intent to Launch Velox Foundation",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=544b8177ea3a5dddd066e000bbbd162c55722ef843fe0ad96b994f004c143ad7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "10:51AM",
+       "headline": "How SpaceX, Facebook, Uber and Rivian stocks moved when lockups ended",
+       "source": "Quartz",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "10:20",
+       "headline": "DoorDash Soars 5% on Expanded Wing Drone Deal: “Autonomous Delivery Is Here”",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=5eca49cfb9ed2e2d79b5487b42e4232c7bb4cf2132ee6f85aceaa575227a51d4",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "09:52",
+       "headline": "UBER or GRAB: Which Ride-Hailing Stock Is the Stronger Play Now?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=a3a7d96df490eb42e1bb0691459588b62182d0768e8f66154556fe2e4d2ee590",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "09:00",
+       "headline": "Uber Eats and Leap Partner to Bring Exclusive Access to More than 20 Premium Fashion, Accessories, and Lifestyle Brands to On-Demand Delivery",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b5aaa225dfbd258eb3993e554cbaaf605f2ceb10a6776fa9525abd3c96449c0d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "08:00",
+       "headline": "FORT Robotics Announces New Board Members Ahead of Public Listing",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=ce57729dc6761da77e7ef1dc39bfa4314c49233993f7c659807605d6d0b85cfb",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "07:05",
+       "headline": "Can Uber Stock Hit $97?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=961e75937e8113a89441872ce3acc04e9212c356cfcd5d7e8715043d1e997e01",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-07",
+       "time": "01:48",
+       "headline": "Reported December 6, 'Waymo’s Robotaxi Rollout Is Losing Momentum; The suspension of highway service, a federal investigation and a Washington, D.C., setback show its technological and regulatory obstacles' - WSJ",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=503c0d7de4842d5e0e9b2480b895e1953eb85431b97d99af2a67e51b0a323e1a",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "20:17",
+       "headline": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=a34e15e096587c07585a6ee16192beae90411d2e0c866baadfa0f808677f3d3a",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": "08:51",
+       "headline": "Jim Chanos Says Uber “Trades at Only 2x Revenues,” About What Waymo Is Worth. That’s a Warning for Tesla",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=aa3ef10ff84088ce79ff6919398c1de700724395cdeac6594334abd91bf7389f",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-05",
+       "time": "23:59",
+       "headline": "Musk Wants a Cybercab “Every 5 Seconds.” Around the Clock, That’s 6.3 Million a Year",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=e95ba9a7d3ec7b1d5914172c757026a8e5746db3be7b6e38289590bfdb7bc5f2",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "sentiment": "negative",
@@ -13770,6 +14330,70 @@
    "gate": "Q4 report (~Feb 2027): FX-neutral revenue growth >= 35% (Q3 41%, down ~2 points a quarter), 15-90 day NPL <= 7.5% (Q3 7.0%), and operating margin >= 6% (Q3 6.3%).",
    "finviz": "https://finviz.com/quote.ashx?t=MELI",
    "days": [
+    {
+     "date": "2026-12-07",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Only opinion/prediction pieces noting a recent 15% price drop; no hard data on growth, NPLs, or margins.",
+     "summary": "Coverage was limited to investor commentary, including a Motley Fool-style piece noting MercadoLibre shares fell about 15% over the past month and debating whether that drop is justified, plus pieces discussing its lending business and comparing it to Alibaba. No new operating metrics relevant to revenue growth, delinquencies, or margins were reported.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-05",
+       "time": null,
+       "headline": "MercadoLibre Just Dropped 15% in a Month. Is \"The Price of the Habit\" Worth Paying?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=3c19c32d40ec57bb9acec151f12b9eb5c8eb98b8044476e00e7ca69c52a6760b",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-06",
+       "time": null,
+       "headline": "Where Could MercadoLibre Stock Be in 5 Years? Start With the Money It Lends.",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=1f46c30b0deafe024b843f7df6babdaae09c23e411d8aaea73f73f5758d7a1e8",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-05",
+       "time": "12:20",
+       "headline": "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=ef50343576291b8ebadc41312e7044b90803373a95dfec894df7f4b7119c05d6",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-05",
+       "time": "10:33",
+       "headline": "Alibaba vs. MercadoLibre: Which International Stock Is a Better Buy for 2027?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=d04ac652000abda83d17ed150b4a70bd134d28af8bea08d15fc6e51fd7501655",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-05",
+       "time": "03:41",
+       "headline": "MercadoLibre Just Dropped 15% in a Month. Is “The Price of the Habit” Worth Paying?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=3c19c32d40ec57bb9acec151f12b9eb5c8eb98b8044476e00e7ca69c52a6760b",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "sentiment": "neutral",
