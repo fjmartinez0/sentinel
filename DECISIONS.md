@@ -631,3 +631,19 @@ you, agreed by you when proposed, or (marked "Claude's default") built as a sens
     dismissed). Also: `live_test.html` and `share_test.html`, written by test_sentinel_live_paths.py, were
     committed by accident in d04c856 (holdings data that is already public, no keys); removed, added to
     .gitignore, and the test now deletes them.
+
+70. **2026-12-12: Credential audit; secret gate tightened.** Reported: real Anthropic credentials committed in
+    ad1c14b (`test_sentinel_tier2.py`, `backups/...`, `test_sentinel_pipeline.py`). Checked every tracked file in
+    all 98 commits and the Oct 31 handoff zip: no Anthropic string of key length (30+ characters after the
+    prefix) has ever been committed; the test values are placeholders (`...-faketoken`, `...-abc`, `...-zzz`,
+    `...-SHOULDNOTPASS`). `backups/` has been in .gitignore since ad1c14b and was never tracked. `.env` was never
+    committed (`git log --all -- .env` is empty). The investor revokes both credentials anyway (a free rotation).
+    One real weakness found and fixed: the gate skipped any match containing "test", "abc", "fake" etc., so a
+    genuine ~100-character key containing one of those by chance would have passed. Now any `sk-ant-` match of 60+
+    characters is refused whatever it contains (a run of one repeated character stays allowed for tests).
+    validate 13 -> 16 checks, including one that scans every tracked file of the live repository.
+    Credentials: Tier 2 (`TIER2_BACKEND=subscription`) and the news digest use only CLAUDE_CODE_OAUTH_TOKEN;
+    `subscription_env()` removes ANTHROPIC_API_KEY before every `claude -p`, so nothing Sentinel runs is billed to
+    the API. ANTHROPIC_API_KEY is used only by the API backend (`--use-api`), which nothing selects
+    automatically; it is dropped from .env. After revoking, a new token is needed (`claude setup-token`, then
+    `sentinel_tier2.py --save-token`); the renewal date moves to Dec 2027.

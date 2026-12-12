@@ -103,6 +103,28 @@ with tempfile.TemporaryDirectory() as td:
     probs = v.scan(base, v.git_files(base, staged=False))
     check("the project's own code and tests pass the gate (no false alarms on the fake keys in tests)", probs == [], probs[:5])
 
+# a real key is ~100 random characters and can contain a "fake" word by chance; it must still be caught
+import secrets as _s, string as _st
+_r = lambda n: "".join(_s.choice(_st.ascii_letters + _st.digits) for _ in range(n))
+with tempfile.TemporaryDirectory() as td:
+    base = Path(td)
+    git(base, "init", "-q", "-b", "main")
+    for i, word in enumerate(("abc", "test", "Fake", "example")):
+        (base / f"k{i}.py").write_text('K = "sk-' + "ant-api03-" + _r(40) + word + _r(50) + 'AA"\n')
+    (base / "o.py").write_text('T = "sk-' + "ant-oat01-" + _r(45) + "zzz" + _r(45) + 'AA"\n')
+    probs = v.scan(base, v.git_files(base, staged=False))
+    check("a key-length Anthropic key or token is caught even if it happens to contain abc/test/fake/example/zzz",
+          {p[0] for p in probs} == {"k0.py", "k1.py", "k2.py", "k3.py", "o.py"}, [p[:2] for p in probs])
+    check("...and the value is never printed in the report", all("sk-ant" not in p[2] for p in probs))
+
+# the live repository: every tracked file, in every folder (site/, reviews/, .github/ ...), must pass
+if (HERE / ".git").exists():
+    tracked = v.git_files(HERE, staged=False)
+    probs = v.scan(HERE, tracked) if tracked else ["git ls-files failed"]
+    check("every file git tracks in this repository is free of keys, tokens and .env values", probs == [], probs[:5])
+else:
+    print("  skip  live repository check (not a git checkout)")
+
 os.unlink(_empty.name)
 print(f"\n{'PASS' if all(results) else 'FAIL'}: {sum(results)}/{len(results)} checks")
 sys.exit(0 if all(results) else 1)

@@ -9,7 +9,8 @@ python3 on the Mac (the git hook) and, later, in GitHub Actions.
 What it refuses:
   * files that must never be published: .env, any *.db / *.db-wal / *.db-shm, .claude_tier2/
   * any file containing the value of a key, token or ntfy topic from .env (8+ characters), or an Anthropic key/token
-    (sk-ant-...), or a GitHub token (ghp_..., github_pat_...)
+    (sk-ant-...), or a GitHub token (ghp_..., github_pat_...). Short test placeholders ("fake", "abc", ...) are
+    allowed; anything key-length (60+ characters) is refused whatever it contains.
 It never prints a secret: only the file name, the line number and which .env name matched.
 
 The repository is public by the investor's choice (decision 57): holdings, costs and gates may be published.
@@ -34,7 +35,17 @@ PATTERNS = [("an Anthropic key or token", re.compile(r"sk-ant-[A-Za-z0-9_\-]{12,
             ("a GitHub token", re.compile(r"\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{20,}|\bgithub_pat_[A-Za-z0-9_]{20,}"))]
 # Test files carry obviously fake keys on purpose; the patterns skip a match containing one of these words.
 FAKE_MARKERS = ("test", "fake", "abc", "zzz", "x" * 20, "example", "dummy", "otherproject", "shouldnotpass")
+# Real Anthropic keys and tokens are ~100 characters of random text, which can contain "abc" or "test" by chance.
+# A match this long is refused even if it contains a fake marker (a run of one repeated character stays allowed).
+REAL_LENGTH = 60
 MIN_SECRET_LEN = 8
+
+
+def looks_fake(match):
+    s = match.lower()
+    if s.startswith("sk-ant-") and len(s) >= REAL_LENGTH and len(set(s[13:])) > 2:
+        return False
+    return any(w in s for w in FAKE_MARKERS)
 SECRET_NAME = re.compile(r"KEY|TOKEN|TOPIC|SECRET|PASS|AUTH|CREDENTIAL", re.I)   # which .env names hold secrets
 
 
@@ -103,7 +114,7 @@ def scan(base, files):
                     problems.append((f, n, f"contains the value of {name} from .env"))
             for label, rx in PATTERNS:
                 for m in rx.finditer(line):
-                    if not any(w in m.group(0).lower() for w in FAKE_MARKERS):
+                    if not looks_fake(m.group(0)):
                         problems.append((f, n, f"looks like {label}"))
     return problems
 
