@@ -12,14 +12,14 @@
     "shares": 17.059,
     "avg_cost": 19.17,
     "cost": 327.02,
-    "price": 11.52,
-    "price_date": "2026-12-11",
+    "price": 10.74,
+    "price_date": "2026-12-14",
     "price_source": "close",
-    "value": 196.52,
-    "gain": -130.5,
-    "change_pct": -39.9,
+    "value": 183.21,
+    "gain": -143.81,
+    "change_pct": -44.0,
     "target": 20.0,
-    "target_to_go_pct": 73.6,
+    "target_to_go_pct": 86.2,
     "target_basis": "Override (decision 64): exit near break-even (cost $19.17), the investor's choice; below the rule's $23.40 (Street $26, 10 analysts, x 0.90). Nov 6: 76% above the price, 'distant' (decision 66).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -42,14 +42,14 @@
     "shares": 0.1769,
     "avg_cost": 1695.7868,
     "cost": 299.98,
-    "price": 1313.11,
-    "price_date": "2026-12-11",
+    "price": 1271.21,
+    "price_date": "2026-12-14",
     "price_source": "close",
-    "value": 232.29,
-    "gain": -67.7,
-    "change_pct": -22.6,
+    "value": 224.88,
+    "gain": -75.11,
+    "change_pct": -25.0,
     "target": 1950.0,
-    "target_to_go_pct": 48.5,
+    "target_to_go_pct": 53.4,
     "target_basis": "Own valuation (decision 64): ~32x FY27 EPS ~$61 (FY26 ~$49 +25%, capacity +30% in 2027); below Street avg ~$2,314 (TIKR, Oct 14). Above-the-high check: the $1,999.96 high (Jun 30) was set on lower earnings.",
     "target_date": "2026-10-31",
     "gtc": null,
@@ -69,14 +69,14 @@
     "shares": 8.0224,
     "avg_cost": 65.01,
     "cost": 521.54,
-    "price": 73.87,
-    "price_date": "2026-12-11",
+    "price": 73.98,
+    "price_date": "2026-12-14",
     "price_source": "close",
-    "value": 592.61,
-    "gain": 71.08,
-    "change_pct": 13.6,
+    "value": 593.5,
+    "gain": 71.96,
+    "change_pct": 13.8,
     "target": 73.8,
-    "target_to_go_pct": -0.1,
+    "target_to_go_pct": -0.2,
     "target_basis": "PROVISIONAL (Nov 5): median $82 of the 5 targets inside 90 days (Deutsche 75, Morgan Stanley 75, Guggenheim 82, New Street 82, UBS 82) x 0.90. None is post-report yet: reset when post-report notes appear (decision 63).",
     "target_date": "2026-11-05",
     "gtc": {
@@ -99,14 +99,14 @@
     "shares": 4.0131,
     "avg_cost": 130.92,
     "cost": 525.4,
-    "price": 78.61,
-    "price_date": "2026-12-11",
+    "price": 78.18,
+    "price_date": "2026-12-14",
     "price_source": "close",
-    "value": 315.47,
-    "gain": -209.93,
-    "change_pct": -40.0,
+    "value": 313.74,
+    "gain": -211.65,
+    "change_pct": -40.3,
     "target": 120.0,
-    "target_to_go_pct": 52.7,
+    "target_to_go_pct": 53.5,
     "target_basis": "PROVISIONAL (Nov 5): ~10 pre-report targets of unclear date (Barclays 109, Citi 125, RBC 129, Mizuho 130, BofA 131, Argus 135, JPM 140, UBS 150, BMO 175, Truist 185), median ~$133 x 0.90. Reset from post-call (Nov 5) notes.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -129,14 +129,14 @@
     "shares": 5.0342,
     "avg_cost": 99.92,
     "cost": 503.02,
-    "price": 77.48,
-    "price_date": "2026-12-11",
+    "price": 74.74,
+    "price_date": "2026-12-14",
     "price_source": "close",
-    "value": 390.05,
-    "gain": -112.97,
-    "change_pct": -22.5,
+    "value": 376.26,
+    "gain": -126.76,
+    "change_pct": -25.2,
     "target": 114.0,
-    "target_to_go_pct": 47.1,
+    "target_to_go_pct": 52.5,
     "target_basis": "PROVISIONAL: stale Street average $126.86 x 0.90 (getquin, undated). Post-report median not yet pulled: reset from screenshots (decision 63).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -159,14 +159,14 @@
     "shares": 7.0,
     "avg_cost": 78.5,
     "cost": 549.5,
-    "price": 60.37,
-    "price_date": "2026-12-11",
+    "price": 60.23,
+    "price_date": "2026-12-14",
     "price_source": "close",
-    "value": 422.59,
-    "gain": -126.91,
-    "change_pct": -23.1,
+    "value": 421.61,
+    "gain": -127.89,
+    "change_pct": -23.3,
     "target": 85.5,
-    "target_to_go_pct": 41.6,
+    "target_to_go_pct": 42.0,
     "target_basis": "Rule (decision 63): median $95 of 8 post-report targets, Nov 4-5 (Wells 87, BTIG 90, Bernstein 90, Rosenblatt 95, KeyBanc 95, BofA 98, Needham 100, Goldman 110) x 0.90. From news aggregators: confirm with a screenshot.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -189,14 +189,14 @@
     "shares": 1.0,
     "avg_cost": 1980.0,
     "cost": 1980.0,
-    "price": 1456.27,
-    "price_date": "2026-12-11",
+    "price": 1422.97,
+    "price_date": "2026-12-14",
     "price_source": "close",
-    "value": 1456.27,
-    "gain": -523.73,
-    "change_pct": -26.5,
+    "value": 1422.97,
+    "gain": -557.03,
+    "change_pct": -28.1,
     "target": 1800.0,
-    "target_to_go_pct": 23.6,
+    "target_to_go_pct": 26.5,
     "target_basis": "PROVISIONAL (Nov 5): 3 post-report targets, below the rule's 5 (Cantor 2,000, BTIG 2,050, Raymond James 2,000), median $2,000 x 0.90. Reset when 5+ are listed.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -215,9 +215,9 @@
   "totals": {
    "USD": {
     "cost": 4706.45,
-    "value": 3605.8,
-    "gain": -1100.65,
-    "change_pct": -23.4
+    "value": 3536.17,
+    "gain": -1170.29,
+    "change_pct": -24.9
    }
   },
   "closed": [
@@ -392,6 +392,81 @@
    "gate": "Exit at market, whatever the price, if the first 500 MW energy services agreement is not signed by Dec 31, 2026, or if new shares are issued.",
    "finviz": "https://finviz.com/quote.ashx?t=LBRT",
    "days": [
+    {
+     "date": "2026-12-14",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "500MW deal still unsigned near Dec 31 deadline; shares fell despite revenue growth and Goldman stayed Neutral.",
+     "summary": "Liberty Energy shares fell even as quarterly sales rose, and Goldman Sachs initiated coverage at Neutral with a $16 price target. Separately, the company confirmed a 401(k) plan blackout tied to a cyberattack at Principal Financial, not to any new share issuance.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-13",
+       "time": null,
+       "headline": "Why Liberty Energy Fell Even As Sales Rose",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=5b29fdde0df3a96c7af0b78bc943de5911a39f65bf390fae3c97b22849b79986",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": null,
+       "headline": "Liberty Energy Says Receives Notice Of Blackout Period Under 401(K) Plan; Principal Financial Group Takes Systems Offline December 3, 2026 After Suspicious Activity",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=f7e33ada8c307a4e8892a231552ec28219e530083d992d55f199af9247c4cbf0",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": null,
+       "headline": "Goldman Sachs Assumes Liberty Energy at Neutral, Announces Price Target of $16",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=5c071d24bf745172850e2d4fc2f9f13b291ff0e0df0b4f0cd6f2140033f1bf7e",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "10:13AM",
+       "headline": "Principal Financial cyberattack aftermath drags into second week",
+       "source": "Cybersecurity Dive",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": "17:59",
+       "headline": "Liberty Energy Inc. Announces Temporary Trading Blackout Period under Employee Benefit Plan",
+       "source": "Fintel",
+       "url": "https://finnhub.io/api/news?id=a2a4ad4bc2ceac44ed8b4269f0be968eb387353c512a0f41adb825cfa26f994d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": "12:56",
+       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 13",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=b3e563a2967f329f6bfd7e6a7b32e2a0b245566c39dbb94e01f2c6abe2f74de7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "sentiment": "neutral",
@@ -1310,6 +1385,114 @@
    "gate": "Q4 report (~late Jan 2027): 2027 guidance implies >= 20% sales growth and gross margin >= 56%; re-score if not, or if the US DUV export bill passes.",
    "finviz": "https://finviz.com/quote.ashx?t=ASML",
    "days": [
+    {
+     "date": "2026-12-14",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "DUV export-restriction bill (MATCH Act) was folded into the defense bill, raising risk flagged by the investor's gate.",
+     "summary": "A bill extending US export curbs to ASML's DUV lithography tools was included in the defense authorization legislation, unsettling foreign governments concerned about overreach. Separately, ASML reported routine transactions under its existing share buyback program, and sector commentary noted a widened valuation discount after a six-month equipment-stock selloff.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-12",
+       "time": null,
+       "headline": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=9dd6d52b78dd74bb61b7c79bca45225e058bd51f107a2117af47cc23ab77f946",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": null,
+       "headline": "ASML reports transactions under its current share buyback program",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=832a308100c57cf9b5ca38de28602705fec05f26334ba4a7794f4b43cc21dbe4",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": null,
+       "headline": "Semiconductor Equipment's Quality-Growth Discount Widens After 39% Six-Month Selloff",
+       "source": "ChartMill",
+       "url": "https://finnhub.io/api/news?id=c8212ed26570dc84e2940bdcf9195b9054e886342cfd38888c4830226649c743",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "10:54",
+       "headline": "Morgan Stanley Sees Asia’s Capital Spending Hitting “$16 Trillion by 2030.” Good News for TSMC and Caterpillar",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=cafd037402cd825dc990924f5ad052b22c1e44e3ba7a3234242207508e705016",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "08:35",
+       "headline": "Semiconductor Equipment’s Quality-Growth Discount Widens After 39% Six-Month Selloff",
+       "source": "ChartMill",
+       "url": "https://finnhub.io/api/news?id=c8212ed26570dc84e2940bdcf9195b9054e886342cfd38888c4830226649c743",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "08:10",
+       "headline": "EQT And 2 Top Growth Stocks To Watch",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=deadeccd8ee393a3119968aab4389e81c807c236e0ba9196fcd783efd87d9d6c",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "05:38",
+       "headline": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=aa99d127d30fd84bf6986024800c01b49782087484cd8b46af9a023d3abd579c",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": "04:30",
+       "headline": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=c402602fab397d8a36bb809e43b10176601762be5497fc8794839c72d09061fe",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-12",
+       "time": "17:20",
+       "headline": "The 5 Best Dividend Stocks to Buy Right Now for 2027",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=ed0d249656992f831d834ea5e615bd7f22572654534a732e15a9bd418ad3859e",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "sentiment": "negative",
@@ -6001,6 +6184,48 @@
    "finviz": "https://finviz.com/quote.ashx?t=NYT",
    "days": [
     {
+     "date": "2026-12-14",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "No new subscriber or revenue data; only an opinion piece ahead of the Feb 2027 report.",
+     "summary": "A SeekingAlpha commentary argues NYT's growth will continue but is already priced into the stock. No new figures on digital-only subscriber adds or subscription revenue growth were reported; the next relevant report is due around February 2027.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-14",
+       "time": null,
+       "headline": "The New York Times Company's Growth Will Continue, But That's Already Priced In",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=981d94a131418ad499ae8ac7b5f10139b99a69e915ffff1d01adf96e32009c06",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": "08:15",
+       "headline": "Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=ddd550ec74f5bf1528b8aae50afd81f7012c4f07723ac51144cb6f352c43b4c8",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-12",
+       "time": "11:15",
+       "headline": "Eric Trump Launches Perigon Capital Partners Even as His Net Worth Takes a $1 Billion Hit",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=05baa6c5c8904c89056be5d80add05308295de6ae95f4ebedc488c1209b68eef",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "sentiment": "neutral",
      "gate_relevant": false,
@@ -7348,6 +7573,48 @@
    "gate": "Q4 report (~Feb 2027): Q4 Energy Storage realized price >= $18/kg (Q4 guided lower) and 2027 volume still 240-260 kt LCE.",
    "finviz": "https://finviz.com/quote.ashx?t=ALB",
    "days": [
+    {
+     "date": "2026-12-14",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "China lithium pricing pressure driving a strategy rethink and a lowered price target bears on the Energy Storage price gate.",
+     "summary": "Albemarle is reportedly reconsidering its China strategy after its stock plunged roughly 45%, tied to weak Chinese lithium pricing. Mizuho maintained an Outperform rating but cut its price target to $115, reflecting continued caution on pricing and margins ahead of the Q4 report.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-14",
+       "time": null,
+       "headline": "Albemarle Rethinks China Strategy After 45% Stock Plunge",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=033e7eac8e18739da5b3d430fe6f1d2968b20fd24fca8cb00c6e458d6aec928b",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": null,
+       "headline": "Mizuho Maintains Outperform on Albemarle, Lowers Price Target to $115",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=48ae6ddb1f05e69bfcf39bc9104060dd505bd5d282c8ac5adc42272a79361296",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": "12:56",
+       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 13",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=b3e563a2967f329f6bfd7e6a7b32e2a0b245566c39dbb94e01f2c6abe2f74de7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "sentiment": "neutral",
@@ -9088,6 +9355,37 @@
    "finviz": "https://finviz.com/quote.ashx?t=HLNE",
    "days": [
     {
+     "date": "2026-12-14",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "No new data on evergreen flows, fund gating, or fee-related earnings; coverage is purely valuation commentary.",
+     "summary": "A valuation piece notes Hamilton Lane shares have fallen about 43% year-to-date and may still trade below fair value. No fresh information on evergreen net inflows, fund gates, or fee-related earnings was reported; the next relevant report is due around February 2027.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-13",
+       "time": null,
+       "headline": "Hamilton Lane (HLNE) Stock Still Trades Below Fair Value Following 43% YTD Fall",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=535ac9a58c326110e556504200593b146f275b449d916cd4580f31ace24e2cc4",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": "12:56",
+       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 13",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=b3e563a2967f329f6bfd7e6a7b32e2a0b245566c39dbb94e01f2c6abe2f74de7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "sentiment": "none",
      "gate_relevant": false,
@@ -10193,6 +10491,180 @@
    "gate": "Q4 report (~Feb 3, 2027): Q4 bookings inside $63.25-65.25B, Mobility constant-currency bookings growth >= 15% (Q3 ~17%), and the Q1 EPS guide not below consensus.",
    "finviz": "https://finviz.com/quote.ashx?t=UBER",
    "days": [
+    {
+     "date": "2026-12-14",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Coverage is dominated by robotaxi-sector commentary and a lawsuit; no data on bookings, mobility growth, or EPS guidance.",
+     "summary": "Uber faces a class-action lawsuit alleging it inflated driver insurance costs. Commentators are split on the stock: one Wall Street view flags a downgrade stance while others still see upside near $97, and separate commentary suggests robotaxi fleet caps could benefit Uber's platform economics. None of these bear directly on the Q4 bookings or mobility growth gate.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-12",
+       "time": null,
+       "headline": "Uber accused of inflating driver insurance costs in class-action lawsuit",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=2778f7207727de2ae7b7bc1d61efcc6017ce6071f27177fa821fe02fe53d3346",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": null,
+       "headline": "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=046135131962e882bca2ae8e0d1e0f9d302540ee61055817e8fd8675ba4e6dc8",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": null,
+       "headline": "“100% of Every Dollar” an AV Makes Leaves the City, Says Jason Calacanis. Robotaxi Caps Are Good News for Uber",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=448ff6c54d9c3f53975d4e16fddd892c09e605702957e708a1d783bc5edb5cb6",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "13:58",
+       "headline": "Rivian Has Slid for a Year: Why Stifel Still Sees 82% Upside",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=a377b8534e7d1519516eda06343b3d98501921a289ed6adbf0caa4c087e6443c",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "08:45",
+       "headline": "Rivian and Uber’s Robotaxi Partnership Could Reshape the Economics of Ridesharing",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=fbf8edecbfc3a2ec2c15b5090a160dbbdd1c2ba881e75c7629448885af154c36",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "06:24",
+       "headline": "Is Uber Stock A Buy Now, Cheap On Cash?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=6fdeade5621fe40de2d13d0fb2b8ff44c5027913b758e7652264c5afa426eab3",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": "23:20",
+       "headline": "Robotaxis Need “$200+ a Day” to Excite Investors, Says Jason Calacanis. Tesla’s $5 Miami Cybercab Rides Make That Hard",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=850eb5d2ef26894c4532f57e12179ff851297deae309c3b6284f4731c5a7e1d1",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": "16:36",
+       "headline": "Tracking Saudi Sovereign Wealth Fund's 13F Portfolio - Q3 2026 Update",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=9beda938b615bf9ec59da0603d362d993b3888ee196bf2cca07520257bb9f86f",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": "11:05",
+       "headline": "Uber Is “a Steal” in the $60s and $70s, Says Jason Calacanis. Arete Sees $46. Who’s Right?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0facf0db8d31929c14676411cd2509c6b168f9f0439755636272e14a01df6fd7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": "06:17",
+       "headline": "1 Million Tesla Robotaxis “by End of 2027 Is Absurd,” Says Gary Black. Regulators Are Why",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=8419b8df8b73bc9ac21a31a7a085f49f8debdb1c89a82693cad27161149a18eb",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": "02:07",
+       "headline": "What Investors Got Wrong About Lucid Group Before A 76% Slide",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=12e1ae111a6bd96e62704aa0f443377540083c8b137c085748c86f005abcb69d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-12",
+       "time": "13:06",
+       "headline": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=c2b128a3b95412cd266feb39d3dc3a3fc78daf1fe9d7ba1cd66be31d84258ea6",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-12",
+       "time": "08:15",
+       "headline": "‘You don’t need capital’: Elon Musk says anyone could run a 20-car robotaxi fleet. Here’s the catch landlords know",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=71512ebc6daf6a73ef2847469703e7975dca589d8afb6c231d3f40c9b1813107",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-12",
+       "time": "01:06PM",
+       "headline": "Can Rivians adventurous spirit survive the robotaxi era?",
+       "source": "TechCrunch",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": "23:30",
+       "headline": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=43af57fd25a7d03a7d2dd535c4cd154ed58a938b3b9f3ed23e1230983fcee145",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "sentiment": "negative",
@@ -16214,6 +16686,103 @@
    "gate": "Q4 report (~Feb 2027): FX-neutral revenue growth >= 35% (Q3 41%, down ~2 points a quarter), 15-90 day NPL <= 7.5% (Q3 7.0%), and operating margin >= 6% (Q3 6.3%).",
    "finviz": "https://finviz.com/quote.ashx?t=MELI",
    "days": [
+    {
+     "date": "2026-12-14",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "Proposed Brazil digital tax (est. ~$260M/yr cost) threatens margin and growth just as the Q4 gate tests those metrics.",
+     "summary": "A new Brazilian bill (CIDE-Digital) proposing a levy on large digital platforms is advancing and could raise MercadoLibre's annual costs, with the company warning of a possible review of 2027 investment plans in Brazil; a valuation piece flags the stock may still be above fair value given this tax threat. Separately, the company highlighted its Mago AI assistant as a new fintech growth avenue, and Morgan Stanley reiterated a bullish long-term price target even after shares fell 38% from their January high.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-14",
+       "time": null,
+       "headline": "MercadoLibre (MELI) Stock May Be Above Fair Value Despite Brazil Tax Threat",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=2f3068c4a077af05a5ef35e6e7f89e8ea145d8528635373f790e87e216089f27",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": null,
+       "headline": "MercadoLibre's Mago AI Assistant Opens a New Fintech Growth Path",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=3811fefb9b87cf7f284c3ee4a75778c76a9962557edbdcf5d5a80ead7a608ca1",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": null,
+       "headline": "MercadoLibre Is 38% Below Its January High. Morgan Stanley Still Sees $2,350",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=46855699f1e707743b8f7fbcf5c3045a80d0b625759ada81e2f1809ae3dc68d4",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "13:12",
+       "headline": "Is MercadoLibre (MELI) A Bargain On Revenue Growth And Mago Momentum?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=e714ccc18ad1f30edfea582c34bcba3e3853b5fbc7c8165e3c842396ee513110",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "07:01",
+       "headline": "2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=570532c5020f3712a95fe2f8e03b5928c5dfc6c81a8e6ae695aff2346ace1b4f",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "06:47",
+       "headline": "Adobe Stock Just Became 1 of Legendary Investor Michael Burry’s Largest Holdings, But Growth Remains Subpar",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=4d4526b0aba0639aeae3388f298a6a7efe948eabb81862a84044a599af5de59c",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-14",
+       "time": "04:30",
+       "headline": "Buckle Up For 2027, It Will Be A Strong Year For Investors",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=5c3f13caba7b2f6e762cb71159dd261ed9fda25a35a13ab79ced55c3ae178aa3",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-13",
+       "time": "04:26",
+       "headline": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound.",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=df78540050370e2d296d83d6b687156dcf7943f264947a2f9aa50e22ab3a612a",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "sentiment": "positive",
