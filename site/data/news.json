@@ -12,14 +12,14 @@
     "shares": 17.059,
     "avg_cost": 19.17,
     "cost": 327.02,
-    "price": 10.88,
-    "price_date": "2026-12-15",
+    "price": 11.29,
+    "price_date": "2026-12-16",
     "price_source": "close",
-    "value": 185.6,
-    "gain": -141.42,
-    "change_pct": -43.2,
+    "value": 192.6,
+    "gain": -134.42,
+    "change_pct": -41.1,
     "target": 20.0,
-    "target_to_go_pct": 83.8,
+    "target_to_go_pct": 77.1,
     "target_basis": "Override (decision 64): exit near break-even (cost $19.17), the investor's choice; below the rule's $23.40 (Street $26, 10 analysts, x 0.90). Nov 6: 76% above the price, 'distant' (decision 66).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -42,14 +42,14 @@
     "shares": 0.1769,
     "avg_cost": 1695.7868,
     "cost": 299.98,
-    "price": 1322.01,
-    "price_date": "2026-12-15",
+    "price": 1329.46,
+    "price_date": "2026-12-16",
     "price_source": "close",
-    "value": 233.86,
-    "gain": -66.12,
-    "change_pct": -22.0,
+    "value": 235.18,
+    "gain": -64.8,
+    "change_pct": -21.6,
     "target": 1950.0,
-    "target_to_go_pct": 47.5,
+    "target_to_go_pct": 46.7,
     "target_basis": "Own valuation (decision 64): ~32x FY27 EPS ~$61 (FY26 ~$49 +25%, capacity +30% in 2027); below Street avg ~$2,314 (TIKR, Oct 14). Above-the-high check: the $1,999.96 high (Jun 30) was set on lower earnings.",
     "target_date": "2026-10-31",
     "gtc": null,
@@ -69,14 +69,14 @@
     "shares": 8.0224,
     "avg_cost": 65.01,
     "cost": 521.54,
-    "price": 72.25,
-    "price_date": "2026-12-15",
+    "price": 74.41,
+    "price_date": "2026-12-16",
     "price_source": "close",
-    "value": 579.62,
-    "gain": 58.08,
-    "change_pct": 11.1,
+    "value": 596.95,
+    "gain": 75.41,
+    "change_pct": 14.5,
     "target": 73.8,
-    "target_to_go_pct": 2.1,
+    "target_to_go_pct": -0.8,
     "target_basis": "PROVISIONAL (Nov 5): median $82 of the 5 targets inside 90 days (Deutsche 75, Morgan Stanley 75, Guggenheim 82, New Street 82, UBS 82) x 0.90. None is post-report yet: reset when post-report notes appear (decision 63).",
     "target_date": "2026-11-05",
     "gtc": {
@@ -99,14 +99,14 @@
     "shares": 4.0131,
     "avg_cost": 130.92,
     "cost": 525.4,
-    "price": 79.17,
-    "price_date": "2026-12-15",
+    "price": 78.25,
+    "price_date": "2026-12-16",
     "price_source": "close",
-    "value": 317.72,
-    "gain": -207.68,
-    "change_pct": -39.5,
+    "value": 314.03,
+    "gain": -211.37,
+    "change_pct": -40.2,
     "target": 120.0,
-    "target_to_go_pct": 51.6,
+    "target_to_go_pct": 53.4,
     "target_basis": "PROVISIONAL (Nov 5): ~10 pre-report targets of unclear date (Barclays 109, Citi 125, RBC 129, Mizuho 130, BofA 131, Argus 135, JPM 140, UBS 150, BMO 175, Truist 185), median ~$133 x 0.90. Reset from post-call (Nov 5) notes.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -129,14 +129,14 @@
     "shares": 5.0342,
     "avg_cost": 99.92,
     "cost": 503.02,
-    "price": 72.89,
-    "price_date": "2026-12-15",
+    "price": 73.28,
+    "price_date": "2026-12-16",
     "price_source": "close",
-    "value": 366.94,
-    "gain": -136.07,
-    "change_pct": -27.1,
+    "value": 368.91,
+    "gain": -134.11,
+    "change_pct": -26.7,
     "target": 114.0,
-    "target_to_go_pct": 56.4,
+    "target_to_go_pct": 55.6,
     "target_basis": "PROVISIONAL: stale Street average $126.86 x 0.90 (getquin, undated). Post-report median not yet pulled: reset from screenshots (decision 63).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -159,14 +159,14 @@
     "shares": 7.0,
     "avg_cost": 78.5,
     "cost": 549.5,
-    "price": 57.74,
-    "price_date": "2026-12-15",
+    "price": 58.3,
+    "price_date": "2026-12-16",
     "price_source": "close",
-    "value": 404.18,
-    "gain": -145.32,
-    "change_pct": -26.4,
+    "value": 408.1,
+    "gain": -141.4,
+    "change_pct": -25.7,
     "target": 85.5,
-    "target_to_go_pct": 48.1,
+    "target_to_go_pct": 46.7,
     "target_basis": "Rule (decision 63): median $95 of 8 post-report targets, Nov 4-5 (Wells 87, BTIG 90, Bernstein 90, Rosenblatt 95, KeyBanc 95, BofA 98, Needham 100, Goldman 110) x 0.90. From news aggregators: confirm with a screenshot.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -189,14 +189,14 @@
     "shares": 1.0,
     "avg_cost": 1980.0,
     "cost": 1980.0,
-    "price": 1395.0,
-    "price_date": "2026-12-15",
+    "price": 1417.45,
+    "price_date": "2026-12-16",
     "price_source": "close",
-    "value": 1395.0,
-    "gain": -585.0,
-    "change_pct": -29.5,
+    "value": 1417.45,
+    "gain": -562.55,
+    "change_pct": -28.4,
     "target": 1800.0,
-    "target_to_go_pct": 29.0,
+    "target_to_go_pct": 27.0,
     "target_basis": "PROVISIONAL (Nov 5): 3 post-report targets, below the rule's 5 (Cantor 2,000, BTIG 2,050, Raymond James 2,000), median $2,000 x 0.90. Reset when 5+ are listed.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -215,9 +215,9 @@
   "totals": {
    "USD": {
     "cost": 4706.45,
-    "value": 3482.92,
-    "gain": -1223.53,
-    "change_pct": -26.0
+    "value": 3533.21,
+    "gain": -1173.25,
+    "change_pct": -24.9
    }
   },
   "closed": [
@@ -392,6 +392,26 @@
    "gate": "Exit at market, whatever the price, if the first 500 MW energy services agreement is not signed by Dec 31, 2026, or if new shares are issued.",
    "finviz": "https://finviz.com/quote.ashx?t=LBRT",
    "days": [
+    {
+     "date": "2026-12-16",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Headline is about Fervo's DOE loan for Google, not Liberty's own 500MW ESA; no signing confirmed yet.",
+     "summary": "The only new item concerns geothermal developer Fervo Energy receiving a $4.8B DOE loan to expand a plant supplying Google, which is a separate company from Liberty Energy's own power-services business. No news confirms whether Liberty's targeted first 500 MW energy services agreement (part of its 1.2 GW AI data-center power deal) has been signed ahead of the Dec 31, 2026 gate deadline.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
     {
      "date": "2026-12-15",
      "sentiment": "none",
@@ -1427,6 +1447,92 @@
    "gate": "Q4 report (~late Jan 2027): 2027 guidance implies >= 20% sales growth and gross margin >= 56%; re-score if not, or if the US DUV export bill passes.",
    "finviz": "https://finviz.com/quote.ashx?t=ASML",
    "days": [
+    {
+     "date": "2026-12-16",
+     "sentiment": "positive",
+     "gate_relevant": true,
+     "reason": "Dutch lobbying against the US chip (MATCH) bill and a stock pop both bear on the export-bill gate condition.",
+     "summary": "ASML shares rose after reports that the Netherlands plans to lobby Washington against a US chip bill (the MATCH Act) that could restrict ASML's DUV tool sales, given ASML gets roughly 20% of 2026 sales from China. The lobbying push suggests the bill has not passed and the Dutch government is actively working to prevent it.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
+       "source": "Yahoo/Barron's",
+       "url": "https://finnhub.io/api/news?id=12c13c2640aac9d91af9728180daf7ef655bb9dba2209eaf774cb9a909bab2fe",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "Why ASML Holding Stock Popped Today",
+       "source": "Yahoo/Motley Fool",
+       "url": "https://finnhub.io/api/news?id=4de13ec81688d54094e8a7347689c5ced82838ab48ca8f6405c913ec7929ac35",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "13:04",
+       "headline": "SK Hynix Yields “a 39% FCF Yield” on 2027 Estimates, Sandisk 35%, Micron 23%. Micron Isn’t the Cheapest",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=9ffead041e8ba62181fbda3c65c123524861c5525ed08b4dfc5cd10ea95d9d59",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "11:27",
+       "headline": "European Equities Traded in the US as American Depositary Receipts Decline Wednesday",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=4ffa8d86a169e3966ba3d180430ab130e110a848e5638c63e5fc60302ed09b37",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "09:07",
+       "headline": "Applied Materials Has Tumbled Since June: Why Bank of America Still Sees 28% Upside",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=f3b318f039efc300d7829c40ea8849836a43090ab8fe12c114c187f254d65e8c",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "00:15",
+       "headline": "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=94e58ef8669d2434bf7653c82eeedff3658fa44e98960d13022142ccdadb4d02",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-15",
+       "time": "16:50",
+       "headline": "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=2c90a35823f7da72e537287cde5c8ac8e8e162bd236f5fbeb528b71933f83e75",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-15",
      "sentiment": "negative",
@@ -6323,6 +6429,26 @@
    "finviz": "https://finviz.com/quote.ashx?t=NYT",
    "days": [
     {
+     "date": "2026-12-16",
+     "sentiment": "negative",
+     "gate_relevant": false,
+     "reason": "Opinion piece criticizes cash spending, not digital-subscriber growth or revenue guidance covered by the gate.",
+     "summary": "A Seeking Alpha opinion piece argues that New York Times Co. is spending its cash recklessly. The item does not address digital-only subscriber adds or subscription revenue growth, which are the metrics the investor's gate is tracking.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "New York Times: Recklessly Spending Its Cash",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=be193a7e0736cc4a31df9974e193d7c466e68be31a174ced099f22c54b72d1fc",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "sentiment": "positive",
      "gate_relevant": false,
@@ -7754,6 +7880,48 @@
    "gate": "Q4 report (~Feb 2027): Q4 Energy Storage realized price >= $18/kg (Q4 guided lower) and 2027 volume still 240-260 kt LCE.",
    "finviz": "https://finviz.com/quote.ashx?t=ALB",
    "days": [
+    {
+     "date": "2026-12-16",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "Analyst price-target cut and sector commentary both reflect continued lithium pricing weakness tied to the gate's realized-price test.",
+     "summary": "Morgan Stanley maintained an Equal-Weight rating on Albemarle but lowered its price target to $92, reflecting caution on the lithium market. Separately, a piece on battery/lithium stocks notes the sector remains out of favor even as suppliers stay profitable, underscoring ongoing pricing pressure relevant to Albemarle's Energy Storage realized-price gate.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "Morgan Stanley Maintains Equal-Weight on Albemarle, Lowers Price Target to $92",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=6d92c1a8d81ce8d19259169fa6f95c8a2c47f60239425a2822cae036408c7d31",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "Battery Stocks Are Still Out of Favor, but Profitable Lithium Suppliers Look Priced for a Bust",
+       "source": "ChartMill",
+       "url": "https://finnhub.io/api/news?id=0f8c3e9d53af643dbdf74f713f445a4f945b374e465376ae55906e9751738305",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "08:00",
+       "headline": "Is Trending Stock Albemarle Corporation (ALB) a Buy Now?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=436d7ce14690af48f97fa7c28150076577fd7dce4337f4b5c2614b86968ce3c8",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-15",
      "sentiment": "negative",
@@ -9578,6 +9746,26 @@
    "finviz": "https://finviz.com/quote.ashx?t=HLNE",
    "days": [
     {
+     "date": "2026-12-16",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Item is about Securitize tokenizing credit funds on a blockchain, not about evergreen net inflows or fee-related earnings.",
+     "summary": "Securitize announced it is bringing three tokenized credit funds to the Injective blockchain. The item does not address Hamilton Lane's evergreen fund flows, fund gating, or fee-related earnings growth that the investor's gate tracks.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "Securitize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=929aa7e87097e4175f3d014aa74644b89afef13e7a694de991532d53bac82854",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "sentiment": "neutral",
      "gate_relevant": false,
@@ -10756,6 +10944,169 @@
    "gate": "Q4 report (~Feb 3, 2027): Q4 bookings inside $63.25-65.25B, Mobility constant-currency bookings growth >= 15% (Q3 ~17%), and the Q1 EPS guide not below consensus.",
    "finviz": "https://finviz.com/quote.ashx?t=UBER",
    "days": [
+    {
+     "date": "2026-12-16",
+     "sentiment": "negative",
+     "gate_relevant": false,
+     "reason": "Stock weakness tied to Tesla Cybercab competitive fears and buy-the-dip commentary, not new Q4 bookings/EPS data.",
+     "summary": "Uber shares hit a 52-week low amid concerns about Tesla's Cybercab robotaxi pricing, and the stock is down roughly 42% from its record high, prompting a wave of 'buy the dip' commentary from analysts. Separately, the Wall Street Journal reported Uber is planning to relaunch a credit card for loyal members. None of these items update the company's previously issued Q4 bookings or EPS guidance.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-15",
+       "time": null,
+       "headline": "Uber Stock Hits 52-Week Low Amid Tesla Cybercab Pricing Concerns",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=21ef464d142c4a2d2f4daea345651e3bb1ff3424355fecceb9a5b1e42c6ce2a1",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "Uber Stock Is Down 42% From Its Record. Is It Time to Buy the Dip?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=1578cdbfdc0f8d5c4980d0f40c1861722ff814ca5a15b3fcb557c3c753e5900a",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": null,
+       "headline": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
+       "source": "The Wall Street Journal",
+       "url": "https://www.wsj.com",
+       "top": true,
+       "reliable": true,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "14:00",
+       "headline": "Uber and Illumia Partner to Advance Innovation in Campus Dining and Mobility",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=8c418bde724a2f1edfd4f4950154749b83fb75f7540552defb66064fd7ef74a2",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "10:54AM",
+       "headline": "Ramps valuation nearly doubles in six months with $3B raise",
+       "source": "TechCrunch",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "10:54",
+       "headline": "Ramp’s valuation nearly doubles in six months with $3B raise",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=9339dcd4cadc56cd892457fc25bd352070d7cf0812c7bc8e423f555fd469a524",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "10:00",
+       "headline": "Launchpoint Announces $45M in Series A Funding Co-Led by Goodwater and GV",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=92422b770c76ce975bd1d13f5cfb128238614fa6f5c883cd3e8da64e32b7615f",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "09:50",
+       "headline": "Dick's Sporting Goods vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=fbaf283be24d8b271fe4c7a459ce955e880bbe0a6240918d017bf958ec860feb",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "06:48",
+       "headline": "Billionaire Bill Ackman Says Some Of His Best Businesses Haven’t Been This Cheap Since March 2020. Here Are His Biggest Bets",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0d9b29ab938b4eef6139b6fe2d239e8831c72f64a8407ef3ad4e7abfab30d7aa",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "05:56",
+       "headline": "Stop Trading Headlines And Value Invest In Uber",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=85977320bf5f2c39b72b8f67a095de5ec7345b559b6292410a3834abc7b5d52f",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-16",
+       "time": "03:30",
+       "headline": "Uber Is “One of the Most Misunderstood and Mispriced Names,” per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=11190cc87354e52835b4f8e13bdf6f0bab7c508b006e574867d535f40a3df86c",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-15",
+       "time": "13:30",
+       "headline": "Uber Technologies Shows Unusual Put Options Activity - Is UBER Too Cheap Here?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=a37be272c0172e12b2801e66db5281321ba665cab037cf8b32129dc0598a81c7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-15",
+       "time": "09:00",
+       "headline": "50,000 Reasons to Bet on Rivian and Uber Stocks Here",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=eb16a38989cc27c3a217cd9b0ea82d80ecb8a9f63d537e7888c9ff28ec92a7b1",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-15",
+       "time": "04:30PM",
+       "headline": "Uber Technologies Inc. stock underperforms Tuesday when compared to competitors",
+       "source": "MarketWatch",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      }
+     ]
+    },
     {
      "date": "2026-12-15",
      "sentiment": "negative",
@@ -17125,6 +17476,14 @@
    "gate": "Q4 report (~Feb 2027): FX-neutral revenue growth >= 35% (Q3 41%, down ~2 points a quarter), 15-90 day NPL <= 7.5% (Q3 7.0%), and operating margin >= 6% (Q3 6.3%).",
    "finviz": "https://finviz.com/quote.ashx?t=MELI",
    "days": [
+    {
+     "date": "2026-12-16",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "No candidate headlines and no recent, reliably sourced news found bearing on the gate.",
+     "summary": "No relevant news.",
+     "headlines": []
+    },
     {
      "date": "2026-12-15",
      "sentiment": "negative",
