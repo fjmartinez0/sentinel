@@ -12,14 +12,14 @@
     "shares": 17.059,
     "avg_cost": 19.17,
     "cost": 327.02,
-    "price": 12.14,
-    "price_date": "2026-12-17",
+    "price": 12.74,
+    "price_date": "2026-12-18",
     "price_source": "close",
-    "value": 207.1,
-    "gain": -119.92,
-    "change_pct": -36.7,
+    "value": 217.33,
+    "gain": -109.69,
+    "change_pct": -33.5,
     "target": 20.0,
-    "target_to_go_pct": 64.7,
+    "target_to_go_pct": 57.0,
     "target_basis": "Override (decision 64): exit near break-even (cost $19.17), the investor's choice; below the rule's $23.40 (Street $26, 10 analysts, x 0.90). Nov 6: 76% above the price, 'distant' (decision 66).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -42,14 +42,14 @@
     "shares": 0.1769,
     "avg_cost": 1695.7868,
     "cost": 299.98,
-    "price": 1396.83,
-    "price_date": "2026-12-17",
+    "price": 1436.14,
+    "price_date": "2026-12-18",
     "price_source": "close",
-    "value": 247.1,
-    "gain": -52.89,
-    "change_pct": -17.6,
+    "value": 254.05,
+    "gain": -45.93,
+    "change_pct": -15.3,
     "target": 1950.0,
-    "target_to_go_pct": 39.6,
+    "target_to_go_pct": 35.8,
     "target_basis": "Own valuation (decision 64): ~32x FY27 EPS ~$61 (FY26 ~$49 +25%, capacity +30% in 2027); below Street avg ~$2,314 (TIKR, Oct 14). Above-the-high check: the $1,999.96 high (Jun 30) was set on lower earnings.",
     "target_date": "2026-10-31",
     "gtc": null,
@@ -69,14 +69,14 @@
     "shares": 8.0224,
     "avg_cost": 65.01,
     "cost": 521.54,
-    "price": 74.38,
-    "price_date": "2026-12-17",
+    "price": 74.28,
+    "price_date": "2026-12-18",
     "price_source": "close",
-    "value": 596.71,
-    "gain": 75.17,
-    "change_pct": 14.4,
+    "value": 595.9,
+    "gain": 74.37,
+    "change_pct": 14.3,
     "target": 73.8,
-    "target_to_go_pct": -0.8,
+    "target_to_go_pct": -0.6,
     "target_basis": "PROVISIONAL (Nov 5): median $82 of the 5 targets inside 90 days (Deutsche 75, Morgan Stanley 75, Guggenheim 82, New Street 82, UBS 82) x 0.90. None is post-report yet: reset when post-report notes appear (decision 63).",
     "target_date": "2026-11-05",
     "gtc": {
@@ -99,14 +99,14 @@
     "shares": 4.0131,
     "avg_cost": 130.92,
     "cost": 525.4,
-    "price": 81.49,
-    "price_date": "2026-12-17",
+    "price": 81.28,
+    "price_date": "2026-12-18",
     "price_source": "close",
-    "value": 327.03,
-    "gain": -198.37,
-    "change_pct": -37.8,
+    "value": 326.18,
+    "gain": -199.21,
+    "change_pct": -37.9,
     "target": 120.0,
-    "target_to_go_pct": 47.3,
+    "target_to_go_pct": 47.6,
     "target_basis": "PROVISIONAL (Nov 5): ~10 pre-report targets of unclear date (Barclays 109, Citi 125, RBC 129, Mizuho 130, BofA 131, Argus 135, JPM 140, UBS 150, BMO 175, Truist 185), median ~$133 x 0.90. Reset from post-call (Nov 5) notes.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -129,14 +129,14 @@
     "shares": 5.0342,
     "avg_cost": 99.92,
     "cost": 503.02,
-    "price": 75.23,
-    "price_date": "2026-12-17",
+    "price": 75.49,
+    "price_date": "2026-12-18",
     "price_source": "close",
-    "value": 378.72,
-    "gain": -124.29,
-    "change_pct": -24.7,
+    "value": 380.03,
+    "gain": -122.99,
+    "change_pct": -24.4,
     "target": 114.0,
-    "target_to_go_pct": 51.5,
+    "target_to_go_pct": 51.0,
     "target_basis": "PROVISIONAL: stale Street average $126.86 x 0.90 (getquin, undated). Post-report median not yet pulled: reset from screenshots (decision 63).",
     "target_date": "2026-10-31",
     "gtc": {
@@ -159,14 +159,14 @@
     "shares": 7.0,
     "avg_cost": 78.5,
     "cost": 549.5,
-    "price": 58.87,
-    "price_date": "2026-12-17",
+    "price": 59.83,
+    "price_date": "2026-12-18",
     "price_source": "close",
-    "value": 412.09,
-    "gain": -137.41,
-    "change_pct": -25.0,
+    "value": 418.81,
+    "gain": -130.69,
+    "change_pct": -23.8,
     "target": 85.5,
-    "target_to_go_pct": 45.2,
+    "target_to_go_pct": 42.9,
     "target_basis": "Rule (decision 63): median $95 of 8 post-report targets, Nov 4-5 (Wells 87, BTIG 90, Bernstein 90, Rosenblatt 95, KeyBanc 95, BofA 98, Needham 100, Goldman 110) x 0.90. From news aggregators: confirm with a screenshot.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -189,14 +189,14 @@
     "shares": 1.0,
     "avg_cost": 1980.0,
     "cost": 1980.0,
-    "price": 1449.58,
-    "price_date": "2026-12-17",
+    "price": 1456.38,
+    "price_date": "2026-12-18",
     "price_source": "close",
-    "value": 1449.58,
-    "gain": -530.42,
-    "change_pct": -26.8,
+    "value": 1456.38,
+    "gain": -523.62,
+    "change_pct": -26.4,
     "target": 1800.0,
-    "target_to_go_pct": 24.2,
+    "target_to_go_pct": 23.6,
     "target_basis": "PROVISIONAL (Nov 5): 3 post-report targets, below the rule's 5 (Cantor 2,000, BTIG 2,050, Raymond James 2,000), median $2,000 x 0.90. Reset when 5+ are listed.",
     "target_date": "2026-11-05",
     "gtc": {
@@ -215,9 +215,9 @@
   "totals": {
    "USD": {
     "cost": 4706.45,
-    "value": 3618.32,
-    "gain": -1088.13,
-    "change_pct": -23.1
+    "value": 3648.7,
+    "gain": -1057.76,
+    "change_pct": -22.5
    }
   },
   "closed": [
@@ -392,6 +392,48 @@
    "gate": "Exit at market, whatever the price, if the first 500 MW energy services agreement is not signed by Dec 31, 2026, or if new shares are issued.",
    "finviz": "https://finviz.com/quote.ashx?t=LBRT",
    "days": [
+    {
+     "date": "2026-12-18",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Only routine admin items; no confirmation yet of the 500MW agreement signing or share issuance.",
+     "summary": "The only new items are a notice that Liberty's 401(k) plan blackout period expired and an amended 8-K filing with the SEC. Neither item addresses whether the first 500 MW energy services agreement has been signed or whether new shares have been issued.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-17",
+       "time": null,
+       "headline": "Liberty Energy Inc. Announces Expiration of 401(k) Plan Blackout Period on December 15, 2026",
+       "source": "Fintel",
+       "url": "https://finnhub.io/api/news?id=fb9e6fa9aa93b11a3a4267de3b126a8762ae1c9dcd411ce742f0919f078e6c7e",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-17",
+       "time": null,
+       "headline": "8-K/A (amended) filed",
+       "source": "SEC filing",
+       "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000074/lbrt-20261211.htm",
+       "top": true,
+       "reliable": true,
+       "official": true,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-17",
+       "time": null,
+       "headline": "8-K (amended) filed: 8-K/A",
+       "source": "SEC filing",
+       "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000074/lbrt-20261211.htm",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "sec"
+      }
+     ]
+    },
     {
      "date": "2026-12-17",
      "sentiment": "none",
@@ -1455,6 +1497,114 @@
    "gate": "Q4 report (~late Jan 2027): 2027 guidance implies >= 20% sales growth and gross margin >= 56%; re-score if not, or if the US DUV export bill passes.",
    "finviz": "https://finviz.com/quote.ashx?t=ASML",
    "days": [
+    {
+     "date": "2026-12-18",
+     "sentiment": "positive",
+     "gate_relevant": false,
+     "reason": "Analyst commentary defends ASML after the selloff but does not touch 2027 guidance specifics or the DUV export bill.",
+     "summary": "Wells Fargo kept its Overweight rating and a $2,200 price target, arguing the recent ASML selloff went too far. Separate coverage noted ASML already has 2028 shipment visibility, and broader chip stocks (including ASML) rallied sharply alongside Nvidia and peers. None of the items confirm 2027 revenue/margin guidance or the status of the proposed US DUV export restrictions.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-18",
+       "time": null,
+       "headline": "Wells Fargo's $2,200 Target Says ASML's Selloff Went Too Far",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b982aee7a95aa2f71fb09f78600ea176490f928983bd39ceecee8a1edd1087f1",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-17",
+       "time": null,
+       "headline": "ASML Holding (ASML) Knows What It Will Ship in 2028. That Is Why It Does Not Need to Borrow",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=ec01047c351e2eb8cd5c891718c20e1fa094d208b6aaa43d09e824f2558f987e",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-17",
+       "time": null,
+       "headline": "Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=1bd31741637a4aa8aa5a6f3f86089c0ae4e8f484c837231ffdd36a7277679704",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "08:36",
+       "headline": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b982aee7a95aa2f71fb09f78600ea176490f928983bd39ceecee8a1edd1087f1",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "07:20",
+       "headline": "Wells Fargo Cut Its Applied Materials Target to $380 From $500. It Still Sees 25% Upside",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=8d78c9d3986b70028712baaa8937e9c42819545d4aec0a3570dc3e49c24c5827",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "06:50",
+       "headline": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=49f4d4a46b36f7421eedd52a6e5e5cc55fe24b5c4bd11164b078a49cbe0318b0",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-17",
+       "time": "17:49",
+       "headline": "Micron Sinks 6% After Record Quarter as CEO Cites “Factors Impacting Our Demand Outlook”",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=c118d337d92d541cbba38060bdb73154c7607206a342f260de165577d1c8d8d7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-17",
+       "time": "06:07",
+       "headline": "Wells Fargo Maintains Overweight on ASML Holding, Lowers Price Target to $2200",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=f1364bda804d876e3f86238688378b83d5872072515baf5ca332386ecd92175b",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-17",
+       "time": "03:28AM",
+       "headline": "European shares rebound on tech boost ahead of ECB decision",
+       "source": "Reuters",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      }
+     ]
+    },
     {
      "date": "2026-12-17",
      "sentiment": "neutral",
@@ -6622,6 +6772,37 @@
    "finviz": "https://finviz.com/quote.ashx?t=NYT",
    "days": [
     {
+     "date": "2026-12-18",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "No new items relate to NYT's digital subscriber or revenue trajectory.",
+     "summary": "No relevant news.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-18",
+       "time": "12:31",
+       "headline": "Nvidia board says it had to bring Jensen Huang back, NYT reports",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=95383397a607db263d74490893f2e009bd03925694bf479734b4a4bf0bea8856",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "11:39",
+       "headline": "Reddit Soars 6% as Analysts Cheer Google Talks Update: “Our Conversations Are Ongoing”",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=cc1b70e43d308403f1c881176350ac62f409b9380a8cb77a31bf43f78cd57230",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "sentiment": "neutral",
      "gate_relevant": false,
@@ -8104,6 +8285,37 @@
    "gate": "Q4 report (~Feb 2027): Q4 Energy Storage realized price >= $18/kg (Q4 guided lower) and 2027 volume still 240-260 kt LCE.",
    "finviz": "https://finviz.com/quote.ashx?t=ALB",
    "days": [
+    {
+     "date": "2026-12-18",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "Permanent Kemerton shutdown and multibillion-dollar charges threaten 2027 LCE volume guidance of 240-260 kt.",
+     "summary": "Albemarle confirmed on December 7, 2026 that it will not restart its idled Kemerton lithium processing plant in Australia, following up on February's decision to idle the remaining train, and warned of charges of up to $2.6 billion. The shares have fallen sharply this year and are trading far below their 52-week high as the market digests the permanent capacity loss.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-07",
+       "time": null,
+       "headline": "Albemarle Announces It Will Not Restart Kemerton Lithium Processing Operations",
+       "source": "Finviz",
+       "url": "https://finviz.com/news/430893/albemarle-announces-it-will-not-restart-kemerton-lithium-processing-operations",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-08",
+       "time": null,
+       "headline": "Why Albemarle Shares Are Plunging Today",
+       "source": "StockStory",
+       "url": "https://stockstory.org/us/stocks/nyse/alb/news/why-up-down/why-albemarle-shares-are-plunging-today",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
     {
      "date": "2026-12-17",
      "sentiment": "negative",
@@ -10001,6 +10213,26 @@
    "finviz": "https://finviz.com/quote.ashx?t=HLNE",
    "days": [
     {
+     "date": "2026-12-18",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Analyst reiterates bullish rating but trims price target; no data on net inflows or fee-related earnings.",
+     "summary": "Keefe, Bruyette & Woods maintained its Outperform rating on Hamilton Lane but lowered its price target to $106. The note does not address evergreen fund flows, gating, or fee-related earnings growth ahead of the fiscal Q3 report.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-17",
+       "time": null,
+       "headline": "Keefe, Bruyette & Woods Maintains Outperform on Hamilton Lane, Lowers Price Target to $106",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=19ffcaecf1fbe91f700f667784f8fa63bc9a3d8ff8d3949f7458f70a7e68e831",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "sentiment": "neutral",
      "gate_relevant": false,
@@ -11230,6 +11462,180 @@
    "gate": "Q4 report (~Feb 3, 2027): Q4 bookings inside $63.25-65.25B, Mobility constant-currency bookings growth >= 15% (Q3 ~17%), and the Q1 EPS guide not below consensus.",
    "finviz": "https://finviz.com/quote.ashx?t=UBER",
    "days": [
+    {
+     "date": "2026-12-18",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "New Darden/Uber Eats deal is a positive for bookings, but Tesla rivalry concerns are pressuring the stock; neither resolves the Q4 gate metrics.",
+     "summary": "Uber Eats landed an exclusive delivery partnership with Darden's Olive Garden, a new bookings driver, even as coverage notes UBER shares are on a roughly three-week losing streak tied to Tesla robotaxi rivalry concerns. A separate piece says Uber's record losing streak has ended but flags the robotaxi threat as still unresolved. None of the items give specifics on Q4 bookings range, Mobility growth, or the Q1 EPS guide.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-18",
+       "time": null,
+       "headline": "DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=6ceb733428bc00e548d3c23be0d556707bc920571abb8c6b813e596815bb410c",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": null,
+       "headline": "Uber's record losing streak is over, but the threat remains",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=73baba7aa937ca42c9f0ff8d1d6557bd29299cf7c7b9d1c2c7653b322dd0c590",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": null,
+       "headline": "Darden Extends Breakout On Q2 Results, Outlook, Uber Partnership",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=bb552c4e86147587d23fc5f498d5f5ad503dd07a6f89411519022551cdd4f71c",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "13:36",
+       "headline": "Sector Update: Consumer Stocks Gain Friday Afternoon",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=a8966ced6da951db7417e8ccd5c4235cdfb7516827c8ac1df5ddfc2cde4fa05d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "13:14",
+       "headline": "Darden Stocks Jump 5.22% as Sales Beat and Olive Garden Heads to Uber Eats",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=684fc8711498ef99fee5a4165055ea682436868aff0033e342c26c9d2a16e1cb",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "13:02",
+       "headline": "Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=e0b26cc6aafcb538fa1b3c548e418afb576b9b719032e5525ddec2ad8529804d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "11:41",
+       "headline": "Darden Found a Third-Party Delivery Deal It Could Live With",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=cca42da69860327d572c8851f1347790b1d289dbba300789704217600685a953",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "11:35",
+       "headline": "Olive Garden’s Comeback Keeps the Darden Stock Rally Going",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=bcdc52cd8010dbf1449c4c651739a3b9bf0beb4e81ea7934a9a93b0fa45b7862",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "11:21",
+       "headline": "Darden Restaurants stock soars to a record high as Olive Garden partners with Uber Eats",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=ee4d51d92a082d2772e9a2df881253993e5cbdbd135bad1cf489dd2d66bd8710",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "11:12AM",
+       "headline": "Credit Karma launches free federal tax filing heres what you need to know",
+       "source": "NY Post",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "11:12",
+       "headline": "Credit Karma launches free federal tax filing — here’s what you need to know",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=3ecc34da281ad2158447ab47802bf4b0cf688b6815453965f23ef63fab970a90",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "11:06",
+       "headline": "Bill Ackman Says Stocks Are “Stupid Cheap.” Wall Street’s AI Panic Has Created the Best Buying Opportunity in 6 Years.",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=65608764ede7ec7a5eed2a6792eed8ba02de95e80f6b651e5966c181966c05b4",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "10:39AM",
+       "headline": "Olive Garden Is Back. That's Great News for Darden Stock.",
+       "source": "Barrons.com",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "09:21AM",
+       "headline": "Darden Restaurants Stock Eyes Post-Earnings Record High",
+       "source": "Schaeffer's Research",
+       "url": null,
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finviz"
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": "09:21",
+       "headline": "Darden Set To Extend Breakout On Q2 Results, Outlook, Uber Partnership",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=c98db70ee8136c16ecd3cda736ef07f0ab30561094ae3289a4a0604ce2ed0356",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-17",
      "sentiment": "neutral",
@@ -17936,6 +18342,48 @@
    "gate": "Q4 report (~Feb 2027): FX-neutral revenue growth >= 35% (Q3 41%, down ~2 points a quarter), 15-90 day NPL <= 7.5% (Q3 7.0%), and operating margin >= 6% (Q3 6.3%).",
    "finviz": "https://finviz.com/quote.ashx?t=MELI",
    "days": [
+    {
+     "date": "2026-12-18",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Coverage is about the stock's post-selloff valuation, not the FX-neutral growth, NPL, or margin metrics in the gate.",
+     "summary": "Commentary pieces note MercadoLibre shares are down more than 35% from their high amid a broader market sell-off, with some analysts framing this as a historical buying opportunity. The items are valuation/opinion-driven and do not report updated revenue growth, delinquency, or margin figures.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-18",
+       "time": null,
+       "headline": "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=b9910f5d35784492abc91e1cb40552e826ed5a3c877a3351e4b22e0c4a79dd5b",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-18",
+       "time": null,
+       "headline": "2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=e8de3898cc2652cbf3121591d8eda19079d5b869dfe0c824c3ca72976ed0183d",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-17",
+       "time": "09:43",
+       "headline": "Michael Burry Shares the Warren Buffett Letters That Shaped His Early Career: ‘Keys to Camelot’",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=365dc5df9e96fbc932606404f94721b7de793561f5500f4ee665a270489e38ee",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-17",
      "sentiment": "neutral",
