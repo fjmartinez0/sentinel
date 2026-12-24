@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "today": "2026-12-23",
- "sub": "S&amp;P 500, your holdings and your watch list. Current month plus two. Generated 2026-12-23. Ledger as of 2026-11-06.",
- "top_html": "<div class=\"banners\"><div class=\"banner warn\">positions.yaml is as of 2026-11-06, 47 days old. Prices, dates and gates below may have moved. 1 gate(s) have passed with no recorded outcome.</div><div class=\"banner\">Scanner data: run #13 from 2026-12-18 (5 days old). 9 NEW candidate(s), 26 stored Finviz dossier(s).</div></div><div class=\"legend\"><span><span class=\"dot accent\"></span> S&amp;P 500</span><span><span class=\"dot held\"></span> Your holding</span><span><span class=\"dot watch\"></span> Watch list or ledger gate</span><span><span class=\"dot cand\"></span> New candidate from the latest screen</span></div><details class=\"checks\"><summary>Ledger checks (9)</summary><ul><li><span class=\"tk\">ALB</span>GTC at $155 differs from target $120 (+29.2%).</li><li><span class=\"tk\">ASML</span>No resting exit order: fractional shares can&#x27;t carry a GTC here, so this exit is manual.</li><li><span class=\"tk\">CHWY</span>Gate passed without a recorded outcome: CHWY print window: EBITDA margin gate (2026-09-02 to 2026-09-10). Fill in `outcome` in positions.yaml.</li><li><span class=\"tk\">CJT.TO</span>Listed under Watch (&quot;gate cleared, target refreshed Aug 21&quot;); not among the holdings in Wealthsimple on Oct 31, 2026. If you own it, move it to `held`.</li><li><span class=\"tk\">GTC orders</span>The recorded orders are NOT reliable: on Nov 4-5 the DUOL and SPGI fills came from August orders ($155 and $483) that differed from what this file said ($170 and $480). Open Wealthsimple &gt; Orders and write down every live order: LBRT ($20 x 17?), NYT ($79.89 x 8?), ALB ($155 x 4?), HLNE ($127 x 5?), UBER ($105 x 7?), MELI ($2,230 x 1?). Then replace UBER with $85.50 x 7, and the others once their targets are reset.</li><li><span class=\"tk\">HLNE</span>GTC at $127 differs from target $114 (+11.4%).</li><li><span class=\"tk\">MELI</span>GTC at $2,230 differs from target $1,800 (+23.9%).</li><li><span class=\"tk\">NYT</span>GTC at $79.89 differs from target $73.80 (+8.3%).</li><li><span class=\"tk\">UBER</span>GTC at $105 differs from target $85.50 (+22.8%).</li></ul></details><section class=\"strip\"><h2>Coming up for your names</h2><div class=\"chips\"><button class=\"chip watch\" data-goto=\"2026-12-31\" title=\"BigIron reaches run-rate (management&#x27;s own timeline)\"><span class=\"c-sym\">RBA</span><span class=\"c-what\">Gate</span><span class=\"c-when\">Dec 31, in 8 days</span></button><button class=\"chip held\" data-goto=\"2027-01-27\" title=\"Earnings\"><span class=\"c-sym\">ASML</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Jan 27, in 35 days</span></button><button class=\"chip held\" data-goto=\"2027-01-27\" title=\"Earnings\"><span class=\"c-sym\">LBRT</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Jan 27, in 35 days</span></button><button class=\"chip watch\" data-goto=\"2027-01-27\" title=\"Earnings\"><span class=\"c-sym\">TXT</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Jan 27, in 35 days</span></button><button class=\"chip held\" data-goto=\"2027-02-02\" title=\"Earnings\"><span class=\"c-sym\">HLNE</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Feb 2, in 41 days</span></button><button class=\"chip held\" data-goto=\"2027-02-03\" title=\"Earnings\"><span class=\"c-sym\">NYT</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Feb 3, in 42 days</span></button><button class=\"chip held\" data-goto=\"2027-02-03\" title=\"Earnings\"><span class=\"c-sym\">UBER</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Feb 3, in 42 days</span></button><button class=\"chip watch\" data-goto=\"2027-02-08\" title=\"Earnings\"><span class=\"c-sym\">MNDY</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Feb 8, in 47 days</span></button></div></section><details class=\"checks\"><summary>Changed since the last Finviz snapshot (21)</summary><ul><li><span class=\"tk\">LBRT</span>since 2026-12-21: Insider Trans: 0.57% -&gt; 0.56%</li><li><span class=\"tk\">ASML</span>since 2026-12-21: 22 new headline(s); Recom: 1.49 -&gt; 1.47</li><li><span class=\"tk\">NYT</span>since 2026-12-21: Target Price: 78.56 -&gt; 79.33</li><li><span class=\"tk\">ALB</span>since 2026-12-21: Target Price: 119.31 -&gt; 117.40; Recom: 1.75 -&gt; 1.80</li><li><span class=\"tk\">UBER</span>since 2026-12-21: 9 new headline(s)</li><li><span class=\"tk\">MELI</span>since 2026-12-21: 1 new headline(s)</li><li><span class=\"tk\">SQM</span>since 2026-12-04: 2 new analyst action(s): Dec 04, 2026 Upgrade GGoldman ($81 → $68); Oct 26, 2023 Upgrade SScotiabank ($84); Target Price: 73.32 -&gt; 69.88; Short Float: 2.69% -&gt; 2.65%</li><li><span class=\"tk\">CHWY</span>since 2026-12-04: 4 new insider trade(s), e.g. Buddy Chester Sub LLC Proposed Sale on Dec 10 &#x27;26; 23 new headline(s); Target Price: 27.87 -&gt; 30.26; Recom: 1.78 -&gt; 1.84; Short Float: 11.26% -&gt; 11.67%</li><li><span class=\"tk\">ONON</span>since 2026-12-04: 6 new insider trade(s), e.g. Maguire Scott Andrew Option Exercise on Dec 05 &#x27;26; 1 new headline(s); Target Price: 43.77 -&gt; 43.72; Short Float: 10.81% -&gt; 9.78%</li><li><span class=\"tk\">MNDY</span>since 2026-12-04: 1 new headline(s); Short Float: 14.24% -&gt; 12.82%</li><li><span class=\"tk\">PSN</span>since 2026-12-04: 1 new analyst action(s): Dec 08, 2026 Initiated MMorgan Stanley ($70); Target Price: 61.36 -&gt; 62.33; Recom: 1.69 -&gt; 1.65; Short Float: 9.19% -&gt; 9.67%</li><li><span class=\"tk\">RBA</span>since 2026-12-04: 1 new analyst action(s): Dec 05, 2022 Upgrade SScotiabank ($59 → $65); 4 new insider trade(s), e.g. KESSLER JAMES FRANCIS Sale on Dec 09 &#x27;26; Target Price: 127.60 -&gt; 125.55; Recom: 1.46 -&gt; 1.53; Insider Trans: -7.75% -&gt; -13.15%; Short Float: 8.83% -&gt; 8.85%</li><li><span class=\"tk\">TXT</span>since 2026-12-04: 1 new analyst action(s): Dec 16, 2026 Downgrade MMorgan Stanley ($95 → $75); 5 new headline(s); Target Price: 101.50 -&gt; 100.07; Recom: 2.16 -&gt; 2.26; Short Float: 4.65% -&gt; 5.11%</li><li><span class=\"tk\">NBIS</span>since 2026-12-04: 1 new analyst action(s): Dec 09, 2026 Initiated CCanaccord Genuity ($190); 35 new headline(s); Target Price: 217.56 -&gt; 216.25; Recom: 1.85 -&gt; 1.82; Insider Trans: -1.63% -&gt; -1.60%; Short Float: 22.58% -&gt; 22.96%</li><li><span class=\"tk\">COO</span>since 2026-12-04: 1 new analyst action(s): Dec 09, 2026 Upgrade CCitigroup ($60 → $72); 1 new headline(s); Target Price: 64.50 -&gt; 65.64; Recom: 2.60 -&gt; 2.50; Short Float: 5.32% -&gt; 5.22%</li><li><span class=\"tk\">SPXC</span>since 2026-12-04: 1 new analyst action(s): May 15, 2025 Initiated BB. Riley Securities ($195); 2 new headline(s); Target Price: 229.69 -&gt; 218.77; Short Float: 3.44% -&gt; 3.56%</li><li><span class=\"tk\">ALNY</span>since 2026-12-11: 5 new headline(s); Target Price: 278.33 -&gt; 278.12</li><li><span class=\"tk\">EXE</span>since 2026-12-04: 1 new analyst action(s): Dec 10, 2026 Initiated TTD Cowen ($104); Target Price: 120.10 -&gt; 118.07; Recom: 1.49 -&gt; 1.53; Insider Trans: 0.37% -&gt; 0.15%; Short Float: 5.64% -&gt; 5.85%</li><li><span class=\"tk\">FUL</span>since 2026-11-20: 1 new analyst action(s): Dec 11, 2026 Initiated JJefferies ($56); 1 new headline(s); Target Price: 66.29 -&gt; 65.00; Recom: 1.44 -&gt; 1.40; Short Float: 4.11% -&gt; 4.10%</li><li><span class=\"tk\">HLI</span>since 2026-11-27: 1 new headline(s); Target Price: 162.89 -&gt; 162.33; Short Float: 3.81% -&gt; 4.04%</li><li><span class=\"tk\">ROL</span>since 2026-12-04: Target Price: 38.62 -&gt; 38.75; Short Float: 7.63% -&gt; 7.40%</li></ul></details><section class=\"strip\"><h2>Candidates from the latest screen</h2><div class=\"scroll\"><table><thead><tr><th>Name</th><th>Next report</th><th>Street (price to target)</th><th>Insider trades</th><th>Latest analyst action</th><th>Dossier</th></tr></thead><tbody><tr><td><span class=\"symbol\">ALNY</span> <span class=\"name\">Alnylam Pharmaceuticals Inc</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-02-11\">Feb 11</button></td><td>172.37 to 278.12 (+61%), recom 1.77</td><td>31 Sale, 10 Proposed Sale, 7 Option Exercise, 2 Buy</td><td>Nov 02, 2026 Downgrade TTruist</td><td>5 days old</td></tr><tr><td><span class=\"symbol\">CTVA</span> <span class=\"name\">Corteva Inc</span></td><td><button class=\"linkbtn\" data-goto=\"2027-02-02\">Feb 2</button></td><td>7.73 to 12.18 (+58%), recom 1.61</td><td>2 Buy, 1 Option Exercise, 1 Sale, 1 Proposed Sale</td><td>Dec 03, 2026 Upgrade BBNP Paribas Exane</td><td>5 days old</td></tr><tr><td><span class=\"symbol\">EXE</span> <span class=\"name\">Expand Energy Corp</span><span class=\"tag changed\">Changed</span></td><td>no date in view</td><td>81.61 to 118.07 (+45%), recom 1.53</td><td>7 Buy, 4 Proposed Sale, 2 Option Exercise</td><td>Dec 10, 2026 Initiated TTD Cowen</td><td>12 days old</td></tr><tr><td><span class=\"symbol\">FBK</span> <span class=\"name\">FB Financial Corp</span></td><td><button class=\"linkbtn\" data-goto=\"2027-01-20\">Jan 20</button></td><td>44.19 to 62.62 (+42%), recom 1.00</td><td>2 Sale, 1 Buy, 1 Proposed Sale</td><td>Jun 25, 2026 Initiated TThe Benchmark Company</td><td>5 days old</td></tr><tr><td><span class=\"symbol\">FUL</span> <span class=\"name\">H.B. Fuller Company</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-01-13\">Jan 13</button></td><td>45.57 to 65.00 (+43%), recom 1.40</td><td>35 Option Exercise, 11 Buy, 2 Sale, 2 Proposed Sale</td><td>Dec 11, 2026 Initiated JJefferies</td><td>5 days old</td></tr><tr><td><span class=\"symbol\">HLI</span> <span class=\"name\">Houlihan Lokey Inc</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-01-27\">Jan 27</button></td><td>131.72 to 162.33 (+23%), recom 2.09</td><td>6 Proposed Sale, 5 Sale, 1 Buy</td><td>Nov 23, 2026 Resumed MMorgan Stanley</td><td>12 days old</td></tr><tr><td><span class=\"symbol\">MCY</span> <span class=\"name\">Mercury General Corp</span></td><td>no date in view</td><td>74.81 to 100.00 (+34%), recom 2.00</td><td>3 Buy</td><td>Feb 12, 2025 Upgrade RRaymond James</td><td>12 days old</td></tr><tr><td><span class=\"symbol\">ROL</span> <span class=\"name\">Rollins Inc</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-02-10\">Feb 10</button></td><td>37.26 to 38.75 (+4%), recom 2.50</td><td>14 Sale, 2 Buy, 1 Proposed Sale</td><td>Nov 09, 2026 Upgrade CCitigroup</td><td>12 days old</td></tr><tr><td><span class=\"symbol\">SF</span> <span class=\"name\">Stifel Financial Corp</span></td><td><button class=\"linkbtn\" data-goto=\"2027-01-27\">Jan 27</button></td><td>62.51 to 81.29 (+30%), recom 2.22</td><td>37 Option Exercise, 3 Sale, 1 Buy, 1 Proposed Sale</td><td>Jan 14, 2026 Downgrade TTD Cowen</td><td>12 days old</td></tr></tbody></table></div></section>",
- "bottom_html": "<section class=\"strip\"><h2>Recently reported</h2><div class=\"scroll\"><table><thead><tr><th>Name</th><th>Date</th><th>EPS vs est.</th><th>EPS surprise</th><th>Revenue surprise</th><th>Rule (10% on EPS or revenue)</th></tr></thead><tbody><tr class=\"\"><td><span class=\"symbol\">CHWY</span> <span class=\"name\">Chewy</span></td><td>Dec 9</td><td>0.39 vs 0.39</td><td>+0.0%</td><td>n/a</td><td>Below threshold: log only</td></tr><tr class=\"\"><td><span class=\"symbol\">COO</span> <span class=\"name\">CooperCompanies</span></td><td>Dec 3</td><td>1.08 vs 1.07</td><td>+0.9%</td><td>n/a</td><td>Below threshold: log only</td></tr></tbody></table></div></section><section class=\"strip offgrid\"><h2>Not on the calendar</h2><h3>Expected, but the earnings source has no date</h3><ul><li><span class=\"tk\">MELI</span>MercadoLibre: ledger says 2027-02 (Q4 2026, ~late Feb. Q3 Nov 4: gate passed (FX-neutral +41%, NPL 7.0% stable) but the stock fell ~13% on operating margin 6.3% (9.8% a year ago).), estimated. No upcoming FMP row.</li><li><span class=\"tk\">SQM</span>SQM: ledger says 2026-11, unstated. No upcoming FMP row.</li><li><span class=\"tk\">CSU.TO</span>Constellation Software: ledger says 2026-11 (~Nov), estimated. No upcoming FMP row.</li><li><span class=\"tk\">RBA</span>RB Global: ledger says 2026-11 (~Nov), estimated. No upcoming FMP row.</li><li><span class=\"tk\">COO</span>CooperCompanies: ledger says 2026-12 (~early Dec (fiscal Q4)), estimated. No upcoming FMP row.</li><li><span class=\"tk\">SPXC</span>SPX Technologies: ledger says 2027-02 (Q3 Oct 29: revenue +20.5% (11.8% organic), adj EPS +20%, but EBITDA guide trimmed; stock fell from ~$167 to ~$143 by Nov 6.), estimated. No upcoming FMP row.</li></ul><h3>Ledger gates outside this view</h3><ul><li><span class=\"tk\">CHWY</span>CHWY print window: EBITDA margin gate (2026-09-02)</li><li><span class=\"tk\">ONON</span>Investor Day -- exact date not yet pulled (no date)</li><li><span class=\"tk\">TXT</span>MV-75 funding resolution -- no confirmed date (no date)</li><li><span class=\"tk\">COO</span>Jana Partners activist campaign -- no confirmed date (no date)</li></ul></section>",
+ "today": "2026-12-24",
+ "sub": "S&amp;P 500, your holdings and your watch list. Current month plus two. Generated 2026-12-24. Ledger as of 2026-11-06.",
+ "top_html": "<div class=\"banners\"><div class=\"banner warn\">positions.yaml is as of 2026-11-06, 48 days old. Prices, dates and gates below may have moved. 1 gate(s) have passed with no recorded outcome.</div><div class=\"banner\">Scanner data: run #13 from 2026-12-18 (6 days old). 9 NEW candidate(s), 26 stored Finviz dossier(s).</div></div><div class=\"legend\"><span><span class=\"dot accent\"></span> S&amp;P 500</span><span><span class=\"dot held\"></span> Your holding</span><span><span class=\"dot watch\"></span> Watch list or ledger gate</span><span><span class=\"dot cand\"></span> New candidate from the latest screen</span></div><details class=\"checks\"><summary>Ledger checks (10)</summary><ul><li><span class=\"tk\">ALB</span>GTC at $155 differs from target $120 (+29.2%).</li><li><span class=\"tk\">ASML</span>No resting exit order: fractional shares can&#x27;t carry a GTC here, so this exit is manual.</li><li><span class=\"tk\">CHWY</span>Gate passed without a recorded outcome: CHWY print window: EBITDA margin gate (2026-09-02 to 2026-09-10). Fill in `outcome` in positions.yaml.</li><li><span class=\"tk\">CJT.TO</span>Listed under Watch (&quot;gate cleared, target refreshed Aug 21&quot;); not among the holdings in Wealthsimple on Oct 31, 2026. If you own it, move it to `held`.</li><li><span class=\"tk\">GTC orders</span>The recorded orders are NOT reliable: on Nov 4-5 the DUOL and SPGI fills came from August orders ($155 and $483) that differed from what this file said ($170 and $480). Open Wealthsimple &gt; Orders and write down every live order: LBRT ($20 x 17?), NYT ($79.89 x 8?), ALB ($155 x 4?), HLNE ($127 x 5?), UBER ($105 x 7?), MELI ($2,230 x 1?). Then replace UBER with $85.50 x 7, and the others once their targets are reset.</li><li><span class=\"tk\">HLNE</span>GTC at $127 differs from target $114 (+11.4%).</li><li><span class=\"tk\">MELI</span>GTC at $2,230 differs from target $1,800 (+23.9%).</li><li><span class=\"tk\">NYT</span>GTC at $79.89 differs from target $73.80 (+8.3%).</li><li><span class=\"tk\">RBA</span>Ledger expects 2026-11; the earnings source has 2027-02-16. Re-verify against the IR page.</li><li><span class=\"tk\">UBER</span>GTC at $105 differs from target $85.50 (+22.8%).</li></ul></details><section class=\"strip\"><h2>Coming up for your names</h2><div class=\"chips\"><button class=\"chip watch\" data-goto=\"2026-12-31\" title=\"BigIron reaches run-rate (management&#x27;s own timeline)\"><span class=\"c-sym\">RBA</span><span class=\"c-what\">Gate</span><span class=\"c-when\">Dec 31, in 7 days</span></button><button class=\"chip held\" data-goto=\"2027-01-27\" title=\"Earnings\"><span class=\"c-sym\">ASML</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Jan 27, in 34 days</span></button><button class=\"chip held\" data-goto=\"2027-01-27\" title=\"Earnings\"><span class=\"c-sym\">LBRT</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Jan 27, in 34 days</span></button><button class=\"chip watch\" data-goto=\"2027-01-27\" title=\"Earnings\"><span class=\"c-sym\">TXT</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Jan 27, in 34 days</span></button><button class=\"chip held\" data-goto=\"2027-02-02\" title=\"Earnings\"><span class=\"c-sym\">HLNE</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Feb 2, in 40 days</span></button><button class=\"chip held\" data-goto=\"2027-02-03\" title=\"Earnings\"><span class=\"c-sym\">NYT</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Feb 3, in 41 days</span></button><button class=\"chip held\" data-goto=\"2027-02-03\" title=\"Earnings\"><span class=\"c-sym\">UBER</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Feb 3, in 41 days</span></button><button class=\"chip watch\" data-goto=\"2027-02-08\" title=\"Earnings\"><span class=\"c-sym\">MNDY</span><span class=\"c-what\">Earnings</span><span class=\"c-when\">Feb 8, in 46 days</span></button></div></section><details class=\"checks\"><summary>Changed since the last Finviz snapshot (20)</summary><ul><li><span class=\"tk\">ASML</span>since 2026-12-22: 24 new headline(s)</li><li><span class=\"tk\">NYT</span>since 2026-12-22: 1 new headline(s)</li><li><span class=\"tk\">HLNE</span>since 2026-12-22: Short Float: 10.62% -&gt; 10.48%</li><li><span class=\"tk\">UBER</span>since 2026-12-22: 10 new headline(s)</li><li><span class=\"tk\">MELI</span>since 2026-12-22: 1 new headline(s)</li><li><span class=\"tk\">SQM</span>since 2026-12-04: 2 new analyst action(s): Dec 04, 2026 Upgrade GGoldman ($81 → $68); Oct 26, 2023 Upgrade SScotiabank ($84); Target Price: 73.32 -&gt; 69.88; Short Float: 2.69% -&gt; 2.65%</li><li><span class=\"tk\">CHWY</span>since 2026-12-04: 4 new insider trade(s), e.g. Buddy Chester Sub LLC Proposed Sale on Dec 10 &#x27;26; 23 new headline(s); Target Price: 27.87 -&gt; 30.26; Recom: 1.78 -&gt; 1.84; Short Float: 11.26% -&gt; 11.67%</li><li><span class=\"tk\">ONON</span>since 2026-12-04: 6 new insider trade(s), e.g. Maguire Scott Andrew Option Exercise on Dec 05 &#x27;26; 1 new headline(s); Target Price: 43.77 -&gt; 43.72; Short Float: 10.81% -&gt; 9.78%</li><li><span class=\"tk\">MNDY</span>since 2026-12-04: 1 new headline(s); Short Float: 14.24% -&gt; 12.82%</li><li><span class=\"tk\">PSN</span>since 2026-12-04: 1 new analyst action(s): Dec 08, 2026 Initiated MMorgan Stanley ($70); Target Price: 61.36 -&gt; 62.33; Recom: 1.69 -&gt; 1.65; Short Float: 9.19% -&gt; 9.67%</li><li><span class=\"tk\">RBA</span>since 2026-12-04: 1 new analyst action(s): Dec 05, 2022 Upgrade SScotiabank ($59 → $65); 4 new insider trade(s), e.g. KESSLER JAMES FRANCIS Sale on Dec 09 &#x27;26; Target Price: 127.60 -&gt; 125.55; Recom: 1.46 -&gt; 1.53; Insider Trans: -7.75% -&gt; -13.15%; Short Float: 8.83% -&gt; 8.85%</li><li><span class=\"tk\">TXT</span>since 2026-12-04: 1 new analyst action(s): Dec 16, 2026 Downgrade MMorgan Stanley ($95 → $75); 5 new headline(s); Target Price: 101.50 -&gt; 100.07; Recom: 2.16 -&gt; 2.26; Short Float: 4.65% -&gt; 5.11%</li><li><span class=\"tk\">NBIS</span>since 2026-12-04: 1 new analyst action(s): Dec 09, 2026 Initiated CCanaccord Genuity ($190); 35 new headline(s); Target Price: 217.56 -&gt; 216.25; Recom: 1.85 -&gt; 1.82; Insider Trans: -1.63% -&gt; -1.60%; Short Float: 22.58% -&gt; 22.96%</li><li><span class=\"tk\">COO</span>since 2026-12-04: 1 new analyst action(s): Dec 09, 2026 Upgrade CCitigroup ($60 → $72); 1 new headline(s); Target Price: 64.50 -&gt; 65.64; Recom: 2.60 -&gt; 2.50; Short Float: 5.32% -&gt; 5.22%</li><li><span class=\"tk\">SPXC</span>since 2026-12-04: 1 new analyst action(s): May 15, 2025 Initiated BB. Riley Securities ($195); 2 new headline(s); Target Price: 229.69 -&gt; 218.77; Short Float: 3.44% -&gt; 3.56%</li><li><span class=\"tk\">ALNY</span>since 2026-12-11: 5 new headline(s); Target Price: 278.33 -&gt; 278.12</li><li><span class=\"tk\">EXE</span>since 2026-12-04: 1 new analyst action(s): Dec 10, 2026 Initiated TTD Cowen ($104); Target Price: 120.10 -&gt; 118.07; Recom: 1.49 -&gt; 1.53; Insider Trans: 0.37% -&gt; 0.15%; Short Float: 5.64% -&gt; 5.85%</li><li><span class=\"tk\">FUL</span>since 2026-11-20: 1 new analyst action(s): Dec 11, 2026 Initiated JJefferies ($56); 1 new headline(s); Target Price: 66.29 -&gt; 65.00; Recom: 1.44 -&gt; 1.40; Short Float: 4.11% -&gt; 4.10%</li><li><span class=\"tk\">HLI</span>since 2026-11-27: 1 new headline(s); Target Price: 162.89 -&gt; 162.33; Short Float: 3.81% -&gt; 4.04%</li><li><span class=\"tk\">ROL</span>since 2026-12-04: Target Price: 38.62 -&gt; 38.75; Short Float: 7.63% -&gt; 7.40%</li></ul></details><section class=\"strip\"><h2>Candidates from the latest screen</h2><div class=\"scroll\"><table><thead><tr><th>Name</th><th>Next report</th><th>Street (price to target)</th><th>Insider trades</th><th>Latest analyst action</th><th>Dossier</th></tr></thead><tbody><tr><td><span class=\"symbol\">ALNY</span> <span class=\"name\">Alnylam Pharmaceuticals Inc</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-02-11\">Feb 11</button></td><td>172.37 to 278.12 (+61%), recom 1.77</td><td>31 Sale, 10 Proposed Sale, 7 Option Exercise, 2 Buy</td><td>Nov 02, 2026 Downgrade TTruist</td><td>6 days old</td></tr><tr><td><span class=\"symbol\">CTVA</span> <span class=\"name\">Corteva Inc</span></td><td><button class=\"linkbtn\" data-goto=\"2027-02-02\">Feb 2</button></td><td>7.73 to 12.18 (+58%), recom 1.61</td><td>2 Buy, 1 Option Exercise, 1 Sale, 1 Proposed Sale</td><td>Dec 03, 2026 Upgrade BBNP Paribas Exane</td><td>6 days old</td></tr><tr><td><span class=\"symbol\">EXE</span> <span class=\"name\">Expand Energy Corp</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-02-16\">Feb 16</button></td><td>81.61 to 118.07 (+45%), recom 1.53</td><td>7 Buy, 4 Proposed Sale, 2 Option Exercise</td><td>Dec 10, 2026 Initiated TTD Cowen</td><td>13 days old</td></tr><tr><td><span class=\"symbol\">FBK</span> <span class=\"name\">FB Financial Corp</span></td><td><button class=\"linkbtn\" data-goto=\"2027-01-20\">Jan 20</button></td><td>44.19 to 62.62 (+42%), recom 1.00</td><td>2 Sale, 1 Buy, 1 Proposed Sale</td><td>Jun 25, 2026 Initiated TThe Benchmark Company</td><td>6 days old</td></tr><tr><td><span class=\"symbol\">FUL</span> <span class=\"name\">H.B. Fuller Company</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-01-13\">Jan 13</button></td><td>45.57 to 65.00 (+43%), recom 1.40</td><td>35 Option Exercise, 11 Buy, 2 Sale, 2 Proposed Sale</td><td>Dec 11, 2026 Initiated JJefferies</td><td>6 days old</td></tr><tr><td><span class=\"symbol\">HLI</span> <span class=\"name\">Houlihan Lokey Inc</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-01-27\">Jan 27</button></td><td>131.72 to 162.33 (+23%), recom 2.09</td><td>6 Proposed Sale, 5 Sale, 1 Buy</td><td>Nov 23, 2026 Resumed MMorgan Stanley</td><td>13 days old</td></tr><tr><td><span class=\"symbol\">MCY</span> <span class=\"name\">Mercury General Corp</span></td><td><button class=\"linkbtn\" data-goto=\"2027-02-16\">Feb 16</button></td><td>74.81 to 100.00 (+34%), recom 2.00</td><td>3 Buy</td><td>Feb 12, 2025 Upgrade RRaymond James</td><td>13 days old</td></tr><tr><td><span class=\"symbol\">ROL</span> <span class=\"name\">Rollins Inc</span><span class=\"tag changed\">Changed</span></td><td><button class=\"linkbtn\" data-goto=\"2027-02-10\">Feb 10</button></td><td>37.26 to 38.75 (+4%), recom 2.50</td><td>14 Sale, 2 Buy, 1 Proposed Sale</td><td>Nov 09, 2026 Upgrade CCitigroup</td><td>13 days old</td></tr><tr><td><span class=\"symbol\">SF</span> <span class=\"name\">Stifel Financial Corp</span></td><td><button class=\"linkbtn\" data-goto=\"2027-01-27\">Jan 27</button></td><td>62.51 to 81.29 (+30%), recom 2.22</td><td>37 Option Exercise, 3 Sale, 1 Buy, 1 Proposed Sale</td><td>Jan 14, 2026 Downgrade TTD Cowen</td><td>13 days old</td></tr></tbody></table></div></section>",
+ "bottom_html": "<section class=\"strip\"><h2>Recently reported</h2><div class=\"scroll\"><table><thead><tr><th>Name</th><th>Date</th><th>EPS vs est.</th><th>EPS surprise</th><th>Revenue surprise</th><th>Rule (10% on EPS or revenue)</th></tr></thead><tbody><tr class=\"\"><td><span class=\"symbol\">CHWY</span> <span class=\"name\">Chewy</span></td><td>Dec 9</td><td>0.39 vs 0.39</td><td>+0.0%</td><td>n/a</td><td>Below threshold: log only</td></tr><tr class=\"\"><td><span class=\"symbol\">COO</span> <span class=\"name\">CooperCompanies</span></td><td>Dec 3</td><td>1.08 vs 1.07</td><td>+0.9%</td><td>n/a</td><td>Below threshold: log only</td></tr></tbody></table></div></section><section class=\"strip offgrid\"><h2>Not on the calendar</h2><h3>Expected, but the earnings source has no date</h3><ul><li><span class=\"tk\">MELI</span>MercadoLibre: ledger says 2027-02 (Q4 2026, ~late Feb. Q3 Nov 4: gate passed (FX-neutral +41%, NPL 7.0% stable) but the stock fell ~13% on operating margin 6.3% (9.8% a year ago).), estimated. No upcoming FMP row.</li><li><span class=\"tk\">SQM</span>SQM: ledger says 2026-11, unstated. No upcoming FMP row.</li><li><span class=\"tk\">CSU.TO</span>Constellation Software: ledger says 2026-11 (~Nov), estimated. No upcoming FMP row.</li><li><span class=\"tk\">COO</span>CooperCompanies: ledger says 2026-12 (~early Dec (fiscal Q4)), estimated. No upcoming FMP row.</li><li><span class=\"tk\">SPXC</span>SPX Technologies: ledger says 2027-02 (Q3 Oct 29: revenue +20.5% (11.8% organic), adj EPS +20%, but EBITDA guide trimmed; stock fell from ~$167 to ~$143 by Nov 6.), estimated. No upcoming FMP row.</li></ul><h3>Ledger gates outside this view</h3><ul><li><span class=\"tk\">CHWY</span>CHWY print window: EBITDA margin gate (2026-09-02)</li><li><span class=\"tk\">ONON</span>Investor Day -- exact date not yet pulled (no date)</li><li><span class=\"tk\">TXT</span>MV-75 funding resolution -- no confirmed date (no date)</li><li><span class=\"tk\">COO</span>Jana Partners activist campaign -- no confirmed date (no date)</li></ul></section>",
  "items": [
   {
    "type": "earnings",
@@ -40,11 +40,11 @@
      ],
      [
       "Last reviewed",
-      "2026-09-26, 88 days ago (stale)"
+      "2026-09-26, 89 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-11 (12 days ago), close Dec 11"
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
      ],
      [
       "Street",
@@ -112,7 +112,7 @@
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-11 (12 days ago), close Dec 11"
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
      ],
      [
       "Street",
@@ -219,7 +219,7 @@
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-18 (5 days ago), close Dec 18"
+      "Finviz page fetched 2026-12-18 (6 days ago), close Dec 18"
      ],
      [
       "Street",
@@ -486,7 +486,7 @@
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-18 (5 days ago), close Dec 18"
+      "Finviz page fetched 2026-12-18 (6 days ago), close Dec 18"
      ],
      [
       "Street",
@@ -1044,15 +1044,15 @@
      ],
      [
       "Price",
-      "$1,365.01 (Finviz close Dec 23, +1.1% that day)"
+      "$1,361.80 (Finviz close Dec 23, -0.2% that day)"
      ],
      [
       "Value / P&L",
-      "$241.47, -19.5%"
+      "$240.90, -19.7%"
      ],
      [
       "Target",
-      "$1,950, +42.9% from price"
+      "$1,950, +43.2% from price"
      ],
      [
       "Resting exit",
@@ -1076,15 +1076,15 @@
      ],
      [
       "Last reviewed",
-      "2026-11-06, 47 days ago (stale)"
+      "2026-11-06, 48 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-22 (1 day ago), close Dec 22"
+      "Finviz page fetched 2026-12-23 (1 day ago), close Dec 23"
      ],
      [
       "Street",
-      "Recom 1.47, target 2318.94, +72% from price"
+      "Recom 1.47, target 2318.94, +70% from price"
      ],
      [
       "Analysts",
@@ -1092,13 +1092,13 @@
      ],
      [
       "News",
-      "Today: ASML China export curbs outlook: scenarios, odds, and key triggers (Investing.com)"
+      "Today: China Eyes Rare Earth Export Ban as U.S. Chip War Escalates (Oilprice.com)"
      ]
     ],
     "flags": [
      {
       "level": "change",
-      "text": "Since the Finviz snapshot of 2026-12-21: 22 new headline(s); Recom: 1.49 -> 1.47"
+      "text": "Since the Finviz snapshot of 2026-12-22: 24 new headline(s)"
      },
      {
       "level": "warn",
@@ -1229,7 +1229,7 @@
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-11 (12 days ago), close Dec 11"
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
      ],
      [
       "Street",
@@ -1301,7 +1301,7 @@
      ],
      [
       "Price",
-      "$13.19 (Finviz close Dec 23, +5.3% that day)"
+      "$13.19 (Finviz close Dec 23, +0.0% that day)"
      ],
      [
       "Value / P&L",
@@ -1333,15 +1333,15 @@
      ],
      [
       "Last reviewed",
-      "2026-11-06, 47 days ago (stale)"
+      "2026-11-06, 48 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-22 (1 day ago), close Dec 22"
+      "Finviz page fetched 2026-12-23 (1 day ago), close Dec 23"
      ],
      [
       "Street",
-      "Recom 1.79, target 25.14, +101% from price"
+      "Recom 1.79, target 25.14, +91% from price"
      ],
      [
       "Analysts",
@@ -1358,15 +1358,14 @@
     ],
     "flags": [
      {
-      "level": "change",
-      "text": "Since the Finviz snapshot of 2026-12-21: Insider Trans: 0.57% -> 0.56%"
+      "level": "info",
+      "text": "No changes since the Finviz snapshot of 2026-12-22."
      }
     ],
     "open_items": [
      "$1.5B 2026 capex vs ~$570M annualized EBITDA; ~$1.3B debt, $669M liquidity at Sep 30. Do not add.",
      "Nov 2-5: -34% in a week ($17.15 -> $11.35): oil fell on US-Iran detente hopes + Nov 5 AI/chip selloff. CFO sold 3,333 sh at $16.74 (Nov 2); CAO bought 3,000 at $15 (Nov 3). At this price an equity raise is likelier: watch 8-Ks (gate)."
-    ],
-    "changed": true
+    ]
    }
   },
   {
@@ -1559,7 +1558,7 @@
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-11 (12 days ago), close Dec 11"
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
      ],
      [
       "Street",
@@ -1637,11 +1636,11 @@
      ],
      [
       "Last reviewed",
-      "2026-08-22, 123 days ago (stale)"
+      "2026-08-22, 124 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-18 (5 days ago), close Dec 18"
+      "Finviz page fetched 2026-12-18 (6 days ago), close Dec 18"
      ],
      [
       "Street",
@@ -2316,7 +2315,7 @@
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-18 (5 days ago), close Dec 18"
+      "Finviz page fetched 2026-12-18 (6 days ago), close Dec 18"
      ],
      [
       "Street",
@@ -2394,15 +2393,15 @@
      ],
      [
       "Price",
-      "$75.03 (Finviz close Dec 23, -0.6% that day)"
+      "$75.30 (Finviz close Dec 23, +0.4% that day)"
      ],
      [
       "Value / P&L",
-      "$377.72, -24.9%"
+      "$379.08, -24.6%"
      ],
      [
       "Target",
-      "$114, +51.9% from price"
+      "$114, +51.4% from price"
      ],
      [
       "Resting exit",
@@ -2426,15 +2425,15 @@
      ],
      [
       "Last reviewed",
-      "2026-11-06, 47 days ago (stale)"
+      "2026-11-06, 48 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-22 (1 day ago), close Dec 22"
+      "Finviz page fetched 2026-12-23 (1 day ago), close Dec 23"
      ],
      [
       "Street",
-      "Recom 1.22, target 123.38, +63% from price"
+      "Recom 1.22, target 123.38, +64% from price"
      ],
      [
       "Analysts",
@@ -2451,18 +2450,19 @@
     ],
     "flags": [
      {
-      "level": "warn",
-      "text": "GTC at $127 differs from target $114 (+11.4%)."
+      "level": "change",
+      "text": "Since the Finviz snapshot of 2026-12-22: Short Float: 10.62% -> 10.48%"
      },
      {
-      "level": "info",
-      "text": "No changes since the Finviz snapshot of 2026-12-21."
+      "level": "warn",
+      "text": "GTC at $127 differs from target $114 (+11.4%)."
      }
     ],
     "open_items": [
      "Confirm from the Nov 3 call transcript that no evergreen fund was gated.",
      "Hunterbrook report still open."
-    ]
+    ],
+    "changed": true
    }
   },
   {
@@ -3096,7 +3096,7 @@
      ],
      [
       "Price",
-      "$78.40 (Finviz close Dec 23, +0.8% that day)"
+      "$78.40 (Finviz close Dec 23, +0.0% that day)"
      ],
      [
       "Value / P&L",
@@ -3128,15 +3128,15 @@
      ],
      [
       "Last reviewed",
-      "2026-11-06, 47 days ago (stale)"
+      "2026-11-06, 48 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-22 (1 day ago), close Dec 22"
+      "Finviz page fetched 2026-12-23 (1 day ago), close Dec 23"
      ],
      [
       "Street",
-      "Recom 2.00, target 79.33, +2% from price"
+      "Recom 2.00, target 79.33, +1% from price"
      ],
      [
       "Analysts",
@@ -3148,13 +3148,13 @@
      ],
      [
       "News",
-      "Dec-18-26: Nvidia board says it had to bring Jensen Huang back, NYT reports (Investing.com)"
+      "Today: Elon Musk's SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn't celebrating yet. (MarketWatch)"
      ]
     ],
     "flags": [
      {
       "level": "change",
-      "text": "Since the Finviz snapshot of 2026-12-21: Target Price: 78.56 -> 79.33"
+      "text": "Since the Finviz snapshot of 2026-12-22: 1 new headline(s)"
      },
      {
       "level": "warn",
@@ -3283,15 +3283,15 @@
      ],
      [
       "Price",
-      "$61.22 (Finviz close Dec 23, +0.5% that day)"
+      "$61.40 (Finviz close Dec 23, +0.3% that day)"
      ],
      [
       "Value / P&L",
-      "$428.54, -22.0%"
+      "$429.80, -21.8%"
      ],
      [
       "Target",
-      "$85.50, +39.7% from price"
+      "$85.50, +39.3% from price"
      ],
      [
       "Resting exit",
@@ -3315,11 +3315,11 @@
      ],
      [
       "Last reviewed",
-      "2026-11-06, 47 days ago (stale)"
+      "2026-11-06, 48 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-22 (1 day ago), close Dec 22"
+      "Finviz page fetched 2026-12-23 (1 day ago), close Dec 23"
      ],
      [
       "Street",
@@ -3331,17 +3331,17 @@
      ],
      [
       "Insiders",
-      "16 trade(s): 8 Proposed Sale, 4 Sale, 3 Buy, 1 Option Exercise; latest Nov 12 '26 West Tony Sale"
+      "15 trade(s): 8 Proposed Sale, 4 Sale, 3 Buy; latest Nov 12 '26 West Tony Sale"
      ],
      [
       "News",
-      "Today: NYC judge blocks delivery worker deactivation law in Uber, Amazon, Instacart win (Quartz)"
+      "Today: SpaceX stock donations sparked 2.3 million Trump Account sign-ups. There's still time to claim yours. (Yahoo Finance)"
      ]
     ],
     "flags": [
      {
       "level": "change",
-      "text": "Since the Finviz snapshot of 2026-12-21: 9 new headline(s)"
+      "text": "Since the Finviz snapshot of 2026-12-22: 10 new headline(s)"
      },
      {
       "level": "warn",
@@ -4394,11 +4394,11 @@
      ],
      [
       "Last reviewed",
-      "2026-08-16, 129 days ago (stale)"
+      "2026-08-16, 130 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-11 (12 days ago), close Dec 11"
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
      ],
      [
       "Street",
@@ -4794,15 +4794,15 @@
      ],
      [
       "Price",
-      "$82.54 (Finviz close Dec 23, -0.5% that day)"
+      "$80.97 (Finviz close Dec 23, -1.9% that day)"
      ],
      [
       "Value / P&L",
-      "$331.24, -37.0%"
+      "$324.94, -38.2%"
      ],
      [
       "Target",
-      "$120, +45.4% from price"
+      "$120, +48.2% from price"
      ],
      [
       "Resting exit",
@@ -4826,11 +4826,11 @@
      ],
      [
       "Last reviewed",
-      "2026-11-06, 47 days ago (stale)"
+      "2026-11-06, 48 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-22 (1 day ago), close Dec 22"
+      "Finviz page fetched 2026-12-23 (1 day ago), close Dec 23"
      ],
      [
       "Street",
@@ -4851,18 +4851,17 @@
     ],
     "flags": [
      {
-      "level": "change",
-      "text": "Since the Finviz snapshot of 2026-12-21: Target Price: 119.31 -> 117.40; Recom: 1.75 -> 1.80"
-     },
-     {
       "level": "warn",
       "text": "GTC at $155 differs from target $120 (+29.2%)."
+     },
+     {
+      "level": "info",
+      "text": "No changes since the Finviz snapshot of 2026-12-22."
      }
     ],
     "open_items": [
      "Q4 Energy Storage sales and EBITDA guided down sequentially (lower market price, higher-cost spodumene)."
-    ],
-    "changed": true
+    ]
    }
   },
   {
@@ -4921,7 +4920,7 @@
    "date": "2027-02-10",
    "time": "",
    "confirmed": false,
-   "est_text": "EPS est. 2.41",
+   "est_text": "EPS est. 2.42",
    "result_text": "",
    "card": null
   },
@@ -5052,11 +5051,11 @@
      ],
      [
       "Last reviewed",
-      "2026-11-09, 44 days ago (stale)"
+      "2026-11-09, 45 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-11 (12 days ago), close Dec 11"
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
      ],
      [
       "Street",
@@ -5119,7 +5118,7 @@
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-11 (12 days ago), close Dec 11"
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
      ],
      [
       "Street",
@@ -5266,7 +5265,7 @@
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-18 (5 days ago), close Dec 18"
+      "Finviz page fetched 2026-12-18 (6 days ago), close Dec 18"
      ],
      [
       "Street",
@@ -5494,11 +5493,11 @@
      ],
      [
       "Last reviewed",
-      "2026-08-22, 123 days ago (stale)"
+      "2026-08-22, 124 days ago (stale)"
      ],
      [
       "Dossier",
-      "Finviz page fetched 2026-12-11 (12 days ago), close Dec 11"
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
      ],
      [
       "Street",
@@ -5632,6 +5631,350 @@
    "time": "",
    "confirmed": false,
    "est_text": "EPS est. -2.39",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "ALLE",
+   "name": "Allegion",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 2.30",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "CDNS",
+   "name": "Cadence Design Systems",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 1.79",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "DTE",
+   "name": "DTE Energy",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 2.11",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "DVN",
+   "name": "Devon Energy",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 1.41",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "EQT",
+   "name": "EQT Corporation",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 0.67",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "candidate",
+   "symbol": "EXE",
+   "name": "Expand Energy Corp",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 2.00",
+   "result_text": "",
+   "card": {
+    "kind": "candidate",
+    "box_label": "Why it is here",
+    "box_text": "It passed the standing screen and is not in your ledger. This is not a verdict: the pre-entry diligence (insider selling class, 12-month price, peer comparison) is still to do.",
+    "gate": null,
+    "rows": [
+     [
+      "Company",
+      "Expand Energy Corp"
+     ],
+     [
+      "Status",
+      "NEW in scanner run #13 (2026-12-18); not in your ledger yet"
+     ],
+     [
+      "Source date",
+      "2027-02-16, estimated (not proof)"
+     ],
+     [
+      "Consensus",
+      "EPS est. 2.00"
+     ],
+     [
+      "Dossier",
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
+     ],
+     [
+      "Street",
+      "Recom 1.53, target 118.07, +45% from price"
+     ],
+     [
+      "Analysts",
+      "20 action(s) on file; latest Dec 10, 2026 Initiated TTD Cowen, Hold, $104"
+     ],
+     [
+      "Insiders",
+      "13 trade(s): 7 Buy, 4 Proposed Sale, 2 Option Exercise; latest Nov 23 '26 Teunissen Marcel Buy"
+     ],
+     [
+      "News",
+      "Nov-19-26: Senate Nears a Vote on a Landmark Permitting Bill. Here's Who Could Benefit. (Barrons.com)"
+     ]
+    ],
+    "flags": [
+     {
+      "level": "change",
+      "text": "Since the Finviz snapshot of 2026-12-04: 1 new analyst action(s): Dec 10, 2026 Initiated TTD Cowen ($104); Target Price: 120.10 -> 118.07; Recom: 1.49 -> 1.53; Insider Trans: 0.37% -> 0.15%; Short Float: 5.64% -> 5.85%"
+     }
+    ],
+    "open_items": [],
+    "changed": true
+   }
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "FE",
+   "name": "FirstEnergy",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 0.57",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "GPC",
+   "name": "Genuine Parts Company",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 1.61",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "LDOS",
+   "name": "Leidos",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 2.69",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "LH",
+   "name": "Labcorp",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 4.50",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "candidate",
+   "symbol": "MCY",
+   "name": "Mercury General Corp",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 3.14",
+   "result_text": "",
+   "card": {
+    "kind": "candidate",
+    "box_label": "Why it is here",
+    "box_text": "It passed the standing screen and is not in your ledger. This is not a verdict: the pre-entry diligence (insider selling class, 12-month price, peer comparison) is still to do.",
+    "gate": null,
+    "rows": [
+     [
+      "Company",
+      "Mercury General Corp"
+     ],
+     [
+      "Status",
+      "NEW in scanner run #13 (2026-12-18); not in your ledger yet"
+     ],
+     [
+      "Source date",
+      "2027-02-16, estimated (not proof)"
+     ],
+     [
+      "Consensus",
+      "EPS est. 3.14"
+     ],
+     [
+      "Dossier",
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
+     ],
+     [
+      "Street",
+      "Recom 2.00, target 100.00, +34% from price"
+     ],
+     [
+      "Analysts",
+      "13 action(s) on file; latest Feb 12, 2025 Upgrade RRaymond James, Outperform → Strong Buy, $70 → $80"
+     ],
+     [
+      "Insiders",
+      "3 trade(s): 3 Buy; latest Dec 07 '26 Little Joshua Eric Buy"
+     ],
+     [
+      "News",
+      "Dec-10-26: The Holiday Gift Insurance Question: Are Expensive Gifts Automatically Covered? (PR Newswire)"
+     ]
+    ],
+    "flags": [],
+    "open_items": []
+   }
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "MDT",
+   "name": "Medtronic",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 1.41",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 0.51",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "watch",
+   "symbol": "RBA",
+   "name": "RB Global",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 1.17",
+   "result_text": "",
+   "card": {
+    "gate": "Real gate is year-end (BigIron run-rate, take-rate). Next earnings is an interim read. Do not size before.",
+    "rows": [
+     [
+      "Status",
+      "Watch, two-sided"
+     ],
+     [
+      "Ledger date",
+      "2026-11 (~Nov), estimated"
+     ],
+     [
+      "Source date",
+      "2027-02-16, estimated (not proof)"
+     ],
+     [
+      "Consensus",
+      "EPS est. 1.17"
+     ],
+     [
+      "Last reviewed",
+      "2026-08-22, 124 days ago (stale)"
+     ],
+     [
+      "Dossier",
+      "Finviz page fetched 2026-12-11 (13 days ago), close Dec 11"
+     ],
+     [
+      "Street",
+      "Recom 1.53, target 125.55, +35% from price"
+     ],
+     [
+      "Analysts",
+      "20 action(s) on file; latest Dec 02, 2026 Initiated JJP Morgan, Overweight, $120"
+     ],
+     [
+      "Insiders",
+      "22 trade(s): 9 Proposed Sale, 8 Sale, 4 Buy, 1 Option Exercise; latest Dec 09 '26 KESSLER JAMES FRANCIS Sale"
+     ],
+     [
+      "News",
+      "Nov-09-26: RB Global Edges Past Consensus But Misses The Whisper As GTV Surges And Take Rate Erodes (Earnings Whispers)"
+     ]
+    ],
+    "flags": [
+     {
+      "level": "change",
+      "text": "Since the Finviz snapshot of 2026-12-04: 1 new analyst action(s): Dec 05, 2022 Upgrade SScotiabank ($59 → $65); 4 new insider trade(s), e.g. KESSLER JAMES FRANCIS Sale on Dec 09 '26; Target Price: 127.60 -> 125.55; Recom: 1.46 -> 1.53; Insider Trans: -7.75% -> -13.15%; Short Float: 8.83% -> 8.85%"
+     },
+     {
+      "level": "warn",
+      "text": "Ledger expects 2026-11; the earnings source has 2027-02-16. Re-verify against the IR page."
+     }
+    ],
+    "open_items": [],
+    "changed": true
+   }
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "RSG",
+   "name": "Republic Services",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 1.76",
+   "result_text": "",
+   "card": null
+  },
+  {
+   "type": "earnings",
+   "kind": "sp500",
+   "symbol": "VMC",
+   "name": "Vulcan Materials Company",
+   "date": "2027-02-16",
+   "time": "",
+   "confirmed": false,
+   "est_text": "EPS est. 2.10",
    "result_text": "",
    "card": null
   },
