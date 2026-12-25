@@ -13,7 +13,7 @@
     "avg_cost": 19.17,
     "cost": 327.02,
     "price": 13.54,
-    "price_date": "2026-12-24",
+    "price_date": "2026-12-25",
     "price_source": "close",
     "value": 230.98,
     "gain": -96.04,
@@ -43,7 +43,7 @@
     "avg_cost": 1695.7868,
     "cost": 299.98,
     "price": 1344.54,
-    "price_date": "2026-12-24",
+    "price_date": "2026-12-25",
     "price_source": "close",
     "value": 237.85,
     "gain": -62.14,
@@ -70,7 +70,7 @@
     "avg_cost": 65.01,
     "cost": 521.54,
     "price": 79.12,
-    "price_date": "2026-12-24",
+    "price_date": "2026-12-25",
     "price_source": "close",
     "value": 634.73,
     "gain": 113.2,
@@ -100,7 +100,7 @@
     "avg_cost": 130.92,
     "cost": 525.4,
     "price": 82.71,
-    "price_date": "2026-12-24",
+    "price_date": "2026-12-25",
     "price_source": "close",
     "value": 331.92,
     "gain": -193.47,
@@ -130,7 +130,7 @@
     "avg_cost": 99.92,
     "cost": 503.02,
     "price": 76.21,
-    "price_date": "2026-12-24",
+    "price_date": "2026-12-25",
     "price_source": "close",
     "value": 383.66,
     "gain": -119.36,
@@ -160,7 +160,7 @@
     "avg_cost": 78.5,
     "cost": 549.5,
     "price": 61.67,
-    "price_date": "2026-12-24",
+    "price_date": "2026-12-25",
     "price_source": "close",
     "value": 431.69,
     "gain": -117.81,
@@ -190,7 +190,7 @@
     "avg_cost": 1980.0,
     "cost": 1980.0,
     "price": 1529.8,
-    "price_date": "2026-12-24",
+    "price_date": "2026-12-25",
     "price_source": "close",
     "value": 1529.8,
     "gain": -450.2,
@@ -392,6 +392,14 @@
    "gate": "Exit at market, whatever the price, if the first 500 MW energy services agreement is not signed by Dec 31, 2026, or if new shares are issued.",
    "finviz": "https://finviz.com/quote.ashx?t=LBRT",
    "days": [
+    {
+     "date": "2026-12-25",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "No new headlines on the 500 MW agreement or share issuance as the Dec 31 deadline nears.",
+     "summary": "No relevant news.",
+     "headlines": []
+    },
     {
      "date": "2026-12-24",
      "sentiment": "none",
@@ -1500,6 +1508,114 @@
    "gate": "Q4 report (~late Jan 2027): 2027 guidance implies >= 20% sales growth and gross margin >= 56%; re-score if not, or if the US DUV export bill passes.",
    "finviz": "https://finviz.com/quote.ashx?t=ASML",
    "days": [
+    {
+     "date": "2026-12-25",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "Trump is set to sign the China DUV/chip export bill, the exact re-score trigger in the gate.",
+     "summary": "Reports say Trump has decided to sign the China chip export bill he previously blamed for pressuring chip stocks. Separate coverage debates whether the bill cuts ASML revenue 10-20% or is offset by a 30% DUV capacity expansion, but the outcome is unresolved.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-25",
+       "time": null,
+       "headline": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=c9318f938749825521ed5ff6c362af0c7da829e986477d9ac5e5130de34a2552",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-25",
+       "time": null,
+       "headline": "The Chip Bill Means “a 10 to 20 Percent Revenue Impact” to ASML. Its 30% DUV Expansion Says Otherwise. Who’s Right?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=34d7654f2c730989893952f72e285362083be79cfcbead9aedf2b15bb463678c",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-25",
+       "time": "10:36",
+       "headline": "Cramer Hates the Setup, Washington Wants Rules, and I’m Still Buying ASML on Red Days",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=c0643ebb9a04bbb8ab5289de5c2158b3708c9ebe9aa0b155490cb0b8fc9c888b",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-25",
+       "time": "09:37",
+       "headline": "Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=e6d567a842abeb3eeabadb14b132f957887360727e1ecf00f73e2f449eeb6171",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-25",
+       "time": "06:11",
+       "headline": "Applied Materials Is Up 16% in 2026 Despite a 60% Slide Since June: Take Profits, or Buy More?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=820eb2fef67d84b5e4ae30ba40e25def6ff1c0dd9e60d84dc7a570f0a060d1e7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "22:43",
+       "headline": "5 Best Long-Term Stocks To Buy According to English Capital Management",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=996be586f0b2626d2806945aa1530eab23f1f4ae04c355e9821dd4321f5665e7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "21:10",
+       "headline": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=d6307cdbab79fc045f3dc38c9a1e2b9ac783e6897cdb45d76c6619a20ce5088d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "07:37",
+       "headline": "What's Going On With SanDisk Stock on Thursday?",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=b40048b0dc30509440b912b1a0020aac9461c7658bf1c68cae90a84d8c1728d7",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "06:45",
+       "headline": "Rep. Hern Trims ASML Holding NV Holdings Again, Selling Up To $50,000",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=259f16d823024ff846367dec754816efe8f6e3fe16d0574a9f23728b11a31879",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-24",
      "sentiment": "negative",
@@ -7440,6 +7556,14 @@
    "finviz": "https://finviz.com/quote.ashx?t=NYT",
    "days": [
     {
+     "date": "2026-12-25",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "No new headlines since the last digest; next subscriber data due with the Q4 report in Feb 2027.",
+     "summary": "No relevant news.",
+     "headlines": []
+    },
+    {
      "date": "2026-12-24",
      "sentiment": "none",
      "gate_relevant": false,
@@ -9023,6 +9147,48 @@
    "gate": "Q4 report (~Feb 2027): Q4 Energy Storage realized price >= $18/kg (Q4 guided lower) and 2027 volume still 240-260 kt LCE.",
    "finviz": "https://finviz.com/quote.ashx?t=ALB",
    "days": [
+    {
+     "date": "2026-12-25",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "Lithium prices stayed depressed and Albemarle is shrinking its footprint, pressuring the $18/kg price gate.",
+     "summary": "Lithium hydroxide prices remain down over 50% from their 2026 high, and Albemarle has decided not to restart its Kemerton, Australia processing plant. The company is also reportedly exploring a sale of four Chinese lithium refineries as it deals with continued oversupply.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-08",
+       "time": null,
+       "headline": "Albemarle abandons Kemerton lithium plant in Western Australia amid weak prices",
+       "source": "S&P Global",
+       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120826-albemarle-abandons-kemerton-lithium-plant-in-western-australia-amid-weak-prices",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-23",
+       "time": null,
+       "headline": "Albemarle Explores Sale of Four Chinese Lithium Refineries Amid Market Shift and Oversupply Pressure",
+       "source": "SMM News",
+       "url": "https://news.metal.com/newscontent/LYOPBVGDO4C2XV2SUQXKDQGO7IVYGQZPRAM54QY-smm-news-albemarle-explores-sale-of-four-chinese-lithium-refineries-amid-market-shift-and-oversupply-pressure",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-25",
+       "time": "01:03",
+       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=f12449888cf1bd62202bb06dac677d511d51ca12e0c5d1b493e9ae603444ddc5",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-24",
      "sentiment": "neutral",
@@ -11099,6 +11265,37 @@
    "finviz": "https://finviz.com/quote.ashx?t=HLNE",
    "days": [
     {
+     "date": "2026-12-25",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Only routine platform/partnership news; nothing on evergreen flows or fee-related earnings.",
+     "summary": "Recent items cover Hamilton Lane being added to the CrowdStreet platform and joining the Allfunds tokenized fund venture (Project Harmonia). Neither touches evergreen fund inflows, gating, or fee-related earnings ahead of the February fiscal Q3 report.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-08",
+       "time": null,
+       "headline": "CrowdStreet adds Hamilton Lane Private Infrastructure Fund to its platform",
+       "source": "Company/industry coverage",
+       "url": "https://www.hamiltonlane.com/en-us/news",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-04",
+       "time": null,
+       "headline": "Hamilton Lane joins Allfunds tokenized fund venture (Project Harmonia)",
+       "source": "Industry coverage",
+       "url": "https://www.hamiltonlane.com/en-us/news",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "sentiment": "neutral",
      "gate_relevant": false,
@@ -12408,6 +12605,125 @@
    "gate": "Q4 report (~Feb 3, 2027): Q4 bookings inside $63.25-65.25B, Mobility constant-currency bookings growth >= 15% (Q3 ~17%), and the Q1 EPS guide not below consensus.",
    "finviz": "https://finviz.com/quote.ashx?t=UBER",
    "days": [
+    {
+     "date": "2026-12-25",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Germany autonomous-ride launch is a growth datapoint but doesn't address Q4 bookings/mobility guide.",
+     "summary": "Uber is entering Germany with autonomous ride-hailing, expanding its driverless footprint in Europe. A separate piece notes the driverless rollout comes with some trade-offs for riders. Neither item updates the specific Q4 bookings or Mobility growth figures the gate tracks.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-24",
+       "time": null,
+       "headline": "Uber Technologies (UBER) Is Entering Germany With Autonomous Ride Hailing",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=ca28804a5cd124f0da224d5fb1bee1b25c3314967a28bb1b711d72c6313797a5",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": null,
+       "headline": "Uber’s driverless push comes with a catch for passengers",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=2b56d3944295ec3427fcece9fb5bbf17992d8e8311bd4d4e42366b6a20742e4a",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-25",
+       "time": "10:38",
+       "headline": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=bc340de4ab04d4e10f24afb253f81f9c84bbd82cf158897c9d476ccb6703416f",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-25",
+       "time": "09:20",
+       "headline": "Rivian Just Gained 16% in a Month: Take Profits, or Buy More?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=5edbc901fdbbbf04b9dd6416c5d45cb99a2a4ba6147656712bb07b3cb7217d61",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-25",
+       "time": "04:55",
+       "headline": "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=17dd4dac30297f96f8a153b9d894585e6e843028fc809236be58b2104c2ffda4",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "23:13",
+       "headline": "Trump Accounts Get Fresh Backing From Brad Gerstner With $50 Match — 15,000 Children Already Qualify",
+       "source": "Benzinga",
+       "url": "https://finnhub.io/api/news?id=d37d76de498a53b9589cc0a1d63e1bdc8e5881c9f55e41bf1d360a5bf1de1d48",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "21:37",
+       "headline": "Uber founder sends Elon Musk a rare message",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=4fffb94cc90b19bd5ed83d53e73b7a5ef7cd939289fc525ed9008c894ab28135",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "16:45",
+       "headline": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=ada54b130956faf51e96211a14f590d73693fc9873f96f7426a1c2032ae90869",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "16:34",
+       "headline": "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=92b139316c8a7050243459606c0c617096b46fa3ef20d949536375c205a026d8",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-24",
+       "time": "15:39",
+       "headline": "Rivian Stock’s (RIVN) 2027 Upside Could Be Limited by Further Dilution",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=e3a29f450ed14861c9dcfe0e0d8553186eddc089d880bbc8bc369ed24d563861",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-24",
      "sentiment": "neutral",
@@ -19898,6 +20214,37 @@
    "gate": "Q4 report (~Feb 2027): FX-neutral revenue growth >= 35% (Q3 41%, down ~2 points a quarter), 15-90 day NPL <= 7.5% (Q3 7.0%), and operating margin >= 6% (Q3 6.3%).",
    "finviz": "https://finviz.com/quote.ashx?t=MELI",
    "days": [
+    {
+     "date": "2026-12-25",
+     "sentiment": "negative",
+     "gate_relevant": true,
+     "reason": "Brazil's new 5% digital levy is reportedly now law, a direct margin headwind for the operating-margin gate.",
+     "summary": "Reports say MercadoLibre stock is down 22.5% in 2026 partly on Brazil's new 5% digital tax, which is set to start being collected in April 2027. Separate coverage says Brazil's Congress passed the levy (Law 15,588) without vetoes, with analysts estimating a multi-point hit to EBIT margin and EPS.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-25",
+       "time": null,
+       "headline": "MercadoLibre Is Down 22.5% in 2026. Brazil’s New 5% Digital Tax Lands in April",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=d1fd16eac2a85526b37794d912464ba41edab62b935d7e177b10268a2849752e",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-11",
+       "time": null,
+       "headline": "Brazil digital tax hits Mercado Livre fees",
+       "source": "Rio Times",
+       "url": "https://riotimesonline.com/brazil-digital-tax-mercado-livre-fees",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
     {
      "date": "2026-12-24",
      "sentiment": "neutral",
