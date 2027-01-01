@@ -13,7 +13,7 @@
     "avg_cost": 19.17,
     "cost": 327.02,
     "price": 12.48,
-    "price_date": "2026-12-31",
+    "price_date": "2027-01-01",
     "price_source": "close",
     "value": 212.9,
     "gain": -114.12,
@@ -43,7 +43,7 @@
     "avg_cost": 1695.7868,
     "cost": 299.98,
     "price": 1354.29,
-    "price_date": "2026-12-31",
+    "price_date": "2027-01-01",
     "price_source": "close",
     "value": 239.57,
     "gain": -60.41,
@@ -70,7 +70,7 @@
     "avg_cost": 65.01,
     "cost": 521.54,
     "price": 78.26,
-    "price_date": "2026-12-31",
+    "price_date": "2027-01-01",
     "price_source": "close",
     "value": 627.83,
     "gain": 106.3,
@@ -100,7 +100,7 @@
     "avg_cost": 130.92,
     "cost": 525.4,
     "price": 81.12,
-    "price_date": "2026-12-31",
+    "price_date": "2027-01-01",
     "price_source": "close",
     "value": 325.54,
     "gain": -199.85,
@@ -130,7 +130,7 @@
     "avg_cost": 99.92,
     "cost": 503.02,
     "price": 72.44,
-    "price_date": "2026-12-31",
+    "price_date": "2027-01-01",
     "price_source": "close",
     "value": 364.68,
     "gain": -138.34,
@@ -160,7 +160,7 @@
     "avg_cost": 78.5,
     "cost": 549.5,
     "price": 58.37,
-    "price_date": "2026-12-31",
+    "price_date": "2027-01-01",
     "price_source": "close",
     "value": 408.59,
     "gain": -140.91,
@@ -190,7 +190,7 @@
     "avg_cost": 1980.0,
     "cost": 1980.0,
     "price": 1478.85,
-    "price_date": "2026-12-31",
+    "price_date": "2027-01-01",
     "price_source": "close",
     "value": 1478.85,
     "gain": -501.15,
@@ -392,6 +392,37 @@
    "gate": "Exit at market, whatever the price, if the first 500 MW energy services agreement is not signed by Dec 31, 2026, or if new shares are issued.",
    "finviz": "https://finviz.com/quote.ashx?t=LBRT",
    "days": [
+    {
+     "date": "2027-01-01",
+     "sentiment": "positive",
+     "gate_relevant": true,
+     "reason": "Liberty disclosed ~600 MW of new energy-services agreements in December, which could satisfy the 500 MW gate.",
+     "summary": "Liberty Energy's power subsidiary signed two energy services agreements covering about 600 megawatts during December, though the company did not name the customers or confirm a link to its earlier 1.2 GW AI-lab deal. Separately, a skeptical opinion piece argued the 'power story' for Liberty needs a paying customer before it's credible, questioning how much revenue these deals will actually generate.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-31",
+       "time": null,
+       "headline": "Liberty Energy Signs Two Power Generation Agreements Covering 600 Megawatts",
+       "source": "Quiver Quant",
+       "url": "https://www.quiverquant.com/news/Liberty+Energy+Signs+Two+Power+Generation+Agreements+Covering+600+Megawatts",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": null,
+       "headline": "Liberty Energy: I'll Buy The Power Story When Someone Pays The Bill",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=babe04d2134400df7d51bb0cb7ed6581a1f973c9c74513d3676e709c59647d00",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
     {
      "date": "2026-12-31",
      "sentiment": "none",
@@ -1387,6 +1418,169 @@
    "gate": "Q4 report (~late Jan 2027): 2027 guidance implies >= 20% sales growth and gross margin >= 56%; re-score if not, or if the US DUV export bill passes.",
    "finviz": "https://finviz.com/quote.ashx?t=ASML",
    "days": [
+    {
+     "date": "2027-01-01",
+     "sentiment": "positive",
+     "gate_relevant": true,
+     "reason": "Large SK hynix equipment order and a possible $7B cushion from the China export bill both support the growth/export-bill gate conditions.",
+     "summary": "SK hynix agreed to buy $7 billion of ASML equipment to expand AI chip output, seen as a strong demand signal. Separately, reporting says ASML could get a '$7 billion cushion' as Congress targets China chip sales, tied to the US DUV export bill the investor is watching. No new guidance was issued; the Q4 report with 2027 guidance is still due later in January.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-31",
+       "time": null,
+       "headline": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=d47be90cb8f6a63c2b3f3ff584cf70c31ac791bece87343a08536f7b7d19e35e",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": null,
+       "headline": "ASML gets $7 billion cushion as Congress targets China sales",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=d572161caa3b62f3355671cc005c206c94f43e1651206ce8a2f03cef79581efb",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": null,
+       "headline": "Why Is ASML Holding (NasdaqGS:ASML) In Focus After A $7 Billion Order?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=162a0c26ebe4558e617b99ff7334f64b6586e1ea42161e641b4ceb2e615e3e27",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "12:08",
+       "headline": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=30e8dfd584637abf3531fea0267e5a76a06f47d62172c97860bdaa6c365880e6",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "11:27",
+       "headline": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=f9880d716fb94c7af22ba0802bb7eb491dc2114ca67ac93dcca4997597554ce3",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "10:35",
+       "headline": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=00217aa3ed891f9ec0e08236c1752e54f9bf7f254a2b198505db9768a81448d8",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "09:50",
+       "headline": "Micron Dropped “On Track” for Its Second Idaho Fab, per SemiAnalysis. That’s Good News for Micron’s Margins",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=1b4cfe9825eeb3721b7f3e3af84d2cc6536de507690ebacb31f0c7c538b9c685",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "08:51",
+       "headline": "Quality Cash Flow Formula - A Promising Start",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=2b23e563acb6be9a29f9558b702936f149a99c5dddeb6c03a780aa36f900b5f4",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "06:41",
+       "headline": "Memory Demand Still Points To A Strong 2027 For Chips",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=ce45c61ac68d030bbed2dd09e89caa6035c269d0ecc4afb144d1931693d7e193",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "06:11",
+       "headline": "Prediction: Here's What ASML Stock Will Be Worth in 5 Years, Now That Its 2030 Sales Forecast Is Within Reach",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0ac5ba7c1c616dbec3085f7e895bb7a23e819ff136ad1e2198e81b7cb832d0f8",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "05:06",
+       "headline": "ASML (NasdaqGS:ASML) Stock Looks To Trade At A Premium As Shares Rose 97%",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=fb1148b048cd0cfdb6390c951a0f694d2a7157f0b8119a113e1b2fd324db0232",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "03:35",
+       "headline": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0f8abd2ef37acbaacf643441834a1be99b0e619bc7e56f8dbfe5be331d217b7b",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "03:10",
+       "headline": "ASML Holding (ASML), What Is Behind The Fresh Attention?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=06879b9c337e32f570281710309aba5e3ba96d2d95087583eb9de16fe7e03db3",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-31",
+       "time": "17:36",
+       "headline": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=499b3f2fcf9bd281929bb23541aba93da50f21c7c8f984f9c8d8a2403e862f18",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-31",
      "sentiment": "neutral",
@@ -7646,6 +7840,26 @@
    "finviz": "https://finviz.com/quote.ashx?t=NYT",
    "days": [
     {
+     "date": "2027-01-01",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "No new company-specific news; only item is a generic dividend-stocks listicle mentioning NYT in passing.",
+     "summary": "No relevant news.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-31",
+       "time": "17:43",
+       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of January 3",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=aa94c3a87867756ee4e2d5af7bd8088cfe2eb3792bd1cd464cb586026eeed704",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "sentiment": "none",
      "gate_relevant": false,
@@ -9262,6 +9476,26 @@
    "gate": "Q4 report (~Feb 2027): Q4 Energy Storage realized price >= $18/kg (Q4 guided lower) and 2027 volume still 240-260 kt LCE.",
    "finviz": "https://finviz.com/quote.ashx?t=ALB",
    "days": [
+    {
+     "date": "2027-01-01",
+     "sentiment": "neutral",
+     "gate_relevant": true,
+     "reason": "General note that lithium producers are 'firming up' vs startups, but no new Q4 price or volume figures yet.",
+     "summary": "A market roundup says battery/lithium producer stocks are firming up while battery startups lag, a mildly supportive signal for lithium pricing trends. There is no new quantitative update on Albemarle's Q4 Energy Storage realized price or 2027 volume guidance in this item.",
+     "headlines": [
+      {
+       "date_iso": "2027-01-01",
+       "time": null,
+       "headline": "Battery Stocks Split as Lithium Producers Firm Up, Startups Lag",
+       "source": "ChartMill",
+       "url": "https://finnhub.io/api/news?id=d4ae9464a41c788936a01d5949f66778f46a7b5b6d101aca6cd4c2b77c32f0ec",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      }
+     ]
+    },
     {
      "date": "2026-12-31",
      "sentiment": "neutral",
@@ -11239,6 +11473,26 @@
    "finviz": "https://finviz.com/quote.ashx?t=HLNE",
    "days": [
     {
+     "date": "2027-01-01",
+     "sentiment": "none",
+     "gate_relevant": false,
+     "reason": "No Hamilton Lane-specific news; only item is a generic dividend-stocks listicle.",
+     "summary": "No relevant news.",
+     "headlines": [
+      {
+       "date_iso": "2026-12-31",
+       "time": "17:43",
+       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of January 3",
+       "source": "SeekingAlpha",
+       "url": "https://finnhub.io/api/news?id=aa94c3a87867756ee4e2d5af7bd8088cfe2eb3792bd1cd464cb586026eeed704",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "sentiment": "neutral",
      "gate_relevant": false,
@@ -12480,6 +12734,59 @@
    "gate": "Q4 report (~Feb 3, 2027): Q4 bookings inside $63.25-65.25B, Mobility constant-currency bookings growth >= 15% (Q3 ~17%), and the Q1 EPS guide not below consensus.",
    "finviz": "https://finviz.com/quote.ashx?t=UBER",
    "days": [
+    {
+     "date": "2027-01-01",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "News covers a catering acquisition and stock pullback, not the Q4 bookings/mobility growth metrics in the gate.",
+     "summary": "Uber agreed to acquire ezCater, a corporate catering platform, for $2.3 billion in cash to expand Uber Eats into workplace food orders, combining ezCater's 140,000+ restaurant network with Uber for Business. Separately, coverage noted Uber shares are down about 11% over the past month, with analysts debating what it would take for the stock to recover toward $65. Neither item addresses the specific Q4 bookings or mobility growth figures the investor is tracking.",
+     "headlines": [
+      {
+       "date_iso": "2027-01-01",
+       "time": null,
+       "headline": "Uber Technologies (UBER) Sets Up $2.3 Billion Deal To Expand Business Food Delivery",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=7f2a57b1e22854764f707aafce68c8510775434b252a4cc08fd48e76f5351a13",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-31",
+       "time": null,
+       "headline": "Uber Is Down 11% in a Month. What Will It Take to Get UBER Stock Back to $65?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=8828d5b5b89ab48b8b1a71290352f3bb1fb585653ce900912fd706cee0befd68",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "11:42",
+       "headline": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=d8f1a19583aba8ef0df940e239f944eea2a22621866f16cf35f9ba2375f21c1d",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-31",
+       "time": "16:20",
+       "headline": "Coupang vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=40cfce0019ba3a03206d5c51d9ee3156db86eec73839dc2bf52aa23bba72d9e5",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-31",
      "sentiment": "neutral",
@@ -19937,6 +20244,59 @@
    "gate": "Q4 report (~Feb 2027): FX-neutral revenue growth >= 35% (Q3 41%, down ~2 points a quarter), 15-90 day NPL <= 7.5% (Q3 7.0%), and operating margin >= 6% (Q3 6.3%).",
    "finviz": "https://finviz.com/quote.ashx?t=MELI",
    "days": [
+    {
+     "date": "2027-01-01",
+     "sentiment": "neutral",
+     "gate_relevant": false,
+     "reason": "Only generic bullish listicles and peer comparisons; no figures on revenue growth, NPLs, or margins.",
+     "summary": "Coverage includes a bullish piece calling MercadoLibre 'the next Amazon' trading at a discount, and a comparison piece weighing MercadoLibre against Shopify as a 2027 pick. Neither item provides new data on FX-neutral revenue growth, loan delinquencies, or operating margin ahead of the Q4 report.",
+     "headlines": [
+      {
+       "date_iso": "2027-01-01",
+       "time": null,
+       "headline": "The Next Amazon Is Already Here in 2027. And It's Trading for a Massive Discount",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=32eee765338808b2c7f2d91769a7ac02955eee1a03e5cdf3595b079f6456af73",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2026-12-31",
+       "time": null,
+       "headline": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=0fb3e6f20684bbf91667c1ea83ab0279c14b767d3e8f81d45a75293b309a9600",
+       "top": true,
+       "reliable": false,
+       "official": false,
+       "via": null
+      },
+      {
+       "date_iso": "2027-01-01",
+       "time": "05:36",
+       "headline": "The Next Amazon Is Already Here in 2027. And It’s Trading for a Massive Discount",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=32eee765338808b2c7f2d91769a7ac02955eee1a03e5cdf3595b079f6456af73",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      },
+      {
+       "date_iso": "2026-12-31",
+       "time": "16:24",
+       "headline": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
+       "source": "Yahoo",
+       "url": "https://finnhub.io/api/news?id=d12573f5f308d3d70eeca7c448597a3a54e8fcd12533eba24a0cdfbc8c0cbb3e",
+       "top": false,
+       "reliable": null,
+       "official": null,
+       "via": "finnhub"
+      }
+     ]
+    },
     {
      "date": "2026-12-31",
      "sentiment": "neutral",
